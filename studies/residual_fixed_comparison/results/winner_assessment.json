@@ -1,0 +1,17 @@
+{
+  "push": {
+    "highest_observed_success": "PPO",
+    "clear_winner_under_99.5_percent_pairwise_ci": false,
+    "rule": "highest mean success across training seeds; declare clear only when top-vs-each competitor simultaneous 99.5% paired hierarchical bootstrap CI is above zero"
+  },
+  "pick_and_place": {
+    "highest_observed_success": "SAC",
+    "clear_winner_under_99.5_percent_pairwise_ci": false,
+    "rule": "highest mean success across training seeds; declare clear only when top-vs-each competitor simultaneous 99.5% paired hierarchical bootstrap CI is above zero"
+  },
+  "switch": {
+    "highest_observed_success": "SAC",
+    "clear_winner_under_99.5_percent_pairwise_ci": false,
+    "rule": "highest mean success across training seeds; declare clear only when top-vs-each competitor simultaneous 99.5% paired hierarchical bootstrap CI is above zero"
+  }
+}

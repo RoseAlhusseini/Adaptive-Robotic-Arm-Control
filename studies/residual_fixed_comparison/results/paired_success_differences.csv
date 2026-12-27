@@ -1,0 +1,61 @@
+task,method_a,method_b,success_rate_difference,simultaneous_ci99_5_low,simultaneous_ci99_5_high,paired_ci95_low,paired_ci95_high,note
+push,PPO,SAC,0.0,0.0,0.0,,,
+push,PPO,A2C,0.0,0.0,0.0,,,
+push,PPO,DDPG,0.0,0.0,0.0,,,
+push,PPO,TD3,0.0,0.0,0.0,,,
+push,SAC,A2C,0.0,0.0,0.0,,,
+push,SAC,DDPG,0.0,0.0,0.0,,,
+push,SAC,TD3,0.0,0.0,0.0,,,
+push,A2C,DDPG,0.0,0.0,0.0,,,
+push,A2C,TD3,0.0,0.0,0.0,,,
+push,DDPG,TD3,0.0,0.0,0.0,,,
+push,PPO,IK_PID,0.0,,,0.0,0.0,95% exploratory paired interval; not multiplicity adjusted
+push,SAC,IK_PID,0.0,,,0.0,0.0,95% exploratory paired interval; not multiplicity adjusted
+push,A2C,IK_PID,0.0,,,0.0,0.0,95% exploratory paired interval; not multiplicity adjusted
+push,DDPG,IK_PID,0.0,,,0.0,0.0,95% exploratory paired interval; not multiplicity adjusted
+push,TD3,IK_PID,0.0,,,0.0,0.0,95% exploratory paired interval; not multiplicity adjusted
+push,PPO,V5_Hybrid,0.0,,,0.0,0.0,"95% exploratory paired interval; independent reference, excluded from RL winner rule"
+push,SAC,V5_Hybrid,0.0,,,0.0,0.0,"95% exploratory paired interval; independent reference, excluded from RL winner rule"
+push,A2C,V5_Hybrid,0.0,,,0.0,0.0,"95% exploratory paired interval; independent reference, excluded from RL winner rule"
+push,DDPG,V5_Hybrid,0.0,,,0.0,0.0,"95% exploratory paired interval; independent reference, excluded from RL winner rule"
+push,TD3,V5_Hybrid,0.0,,,0.0,0.0,"95% exploratory paired interval; independent reference, excluded from RL winner rule"
+pick_and_place,PPO,SAC,-0.020000000000000018,-0.07999999999999996,0.033333333333333215,,,
+pick_and_place,PPO,A2C,0.0033333333333334103,-0.05333333333333323,0.06333333333333335,,,
+pick_and_place,PPO,DDPG,-0.013333333333333197,-0.08999999999999997,0.06000000000000005,,,
+pick_and_place,PPO,TD3,-0.00666666666666671,-0.07000000000000006,0.043333333333333335,,,
+pick_and_place,SAC,A2C,0.023333333333333428,-0.033333333333333326,0.09999999999999987,,,
+pick_and_place,SAC,DDPG,0.006666666666666821,-0.06333333333333324,0.07333333333333336,,,
+pick_and_place,SAC,TD3,0.013333333333333308,-0.04667500000000007,0.07666666666666655,,,
+pick_and_place,A2C,DDPG,-0.016666666666666607,-0.10333333333333317,0.06666666666666665,,,
+pick_and_place,A2C,TD3,-0.01000000000000012,-0.08333333333333326,0.043333333333333446,,,
+pick_and_place,DDPG,TD3,0.0066666666666664876,-0.07666666666666666,0.07999999999999996,,,
+pick_and_place,PPO,IK_PID,0.08666666666666667,,,0.030000000000000027,0.1499999999999999,95% exploratory paired interval; not multiplicity adjusted
+pick_and_place,SAC,IK_PID,0.10666666666666669,,,0.040000000000000036,0.17666666666666664,95% exploratory paired interval; not multiplicity adjusted
+pick_and_place,A2C,IK_PID,0.08333333333333326,,,0.029999999999999912,0.14333333333333342,95% exploratory paired interval; not multiplicity adjusted
+pick_and_place,DDPG,IK_PID,0.09999999999999987,,,0.033333333333333326,0.17333333333333334,95% exploratory paired interval; not multiplicity adjusted
+pick_and_place,TD3,IK_PID,0.09333333333333338,,,0.033333333333333326,0.16000000000000003,95% exploratory paired interval; not multiplicity adjusted
+pick_and_place,PPO,V5_Hybrid,-0.053333333333333344,,,-0.10333333333333328,-0.01333333333333342,"95% exploratory paired interval; independent reference, excluded from RL winner rule"
+pick_and_place,SAC,V5_Hybrid,-0.033333333333333326,,,-0.07000000000000006,-0.0033333333333334103,"95% exploratory paired interval; independent reference, excluded from RL winner rule"
+pick_and_place,A2C,V5_Hybrid,-0.056666666666666754,,,-0.10666666666666669,-0.01666666666666672,"95% exploratory paired interval; independent reference, excluded from RL winner rule"
+pick_and_place,DDPG,V5_Hybrid,-0.04000000000000015,,,-0.09333333333333327,0.0,"95% exploratory paired interval; independent reference, excluded from RL winner rule"
+pick_and_place,TD3,V5_Hybrid,-0.046666666666666634,,,-0.08999999999999997,-0.01333333333333342,"95% exploratory paired interval; independent reference, excluded from RL winner rule"
+switch,PPO,SAC,-0.20000000000000007,-0.31666666666666654,-0.08999999999999997,,,
+switch,PPO,A2C,-0.0033333333333334103,-0.1466666666666666,0.1233333333333334,,,
+switch,PPO,DDPG,-0.15666666666666673,-0.2699999999999999,-0.053333333333333344,,,
+switch,PPO,TD3,-0.18000000000000016,-0.28667499999999996,-0.08000000000000007,,,
+switch,SAC,A2C,0.19666666666666666,0.056666666666666754,0.35000833333333503,,,
+switch,SAC,DDPG,0.043333333333333335,-0.053333333333333344,0.14,,,
+switch,SAC,TD3,0.019999999999999907,-0.050000000000000044,0.100008333333335,,,
+switch,A2C,DDPG,-0.15333333333333332,-0.29000000000000004,-0.01333333333333342,,,
+switch,A2C,TD3,-0.17666666666666675,-0.3133416666666668,-0.043333333333333335,,,
+switch,DDPG,TD3,-0.023333333333333428,-0.10666666666666658,0.06666666666666665,,,
+switch,PPO,IK_PID,0.036666666666666625,,,-0.01666666666666672,0.08999999999999997,95% exploratory paired interval; not multiplicity adjusted
+switch,SAC,IK_PID,0.2366666666666667,,,0.15666666666666662,0.32666666666666666,95% exploratory paired interval; not multiplicity adjusted
+switch,A2C,IK_PID,0.040000000000000036,,,-0.07000000000000006,0.15000000000000002,95% exploratory paired interval; not multiplicity adjusted
+switch,DDPG,IK_PID,0.19333333333333336,,,0.10999999999999999,0.2833333333333333,95% exploratory paired interval; not multiplicity adjusted
+switch,TD3,IK_PID,0.21666666666666679,,,0.14,0.30000000000000004,95% exploratory paired interval; not multiplicity adjusted
+switch,PPO,V5_Hybrid,-0.27333333333333343,,,-0.36,-0.19333333333333336,"95% exploratory paired interval; independent reference, excluded from RL winner rule"
+switch,SAC,V5_Hybrid,-0.07333333333333336,,,-0.1333333333333333,-0.023333333333333428,"95% exploratory paired interval; independent reference, excluded from RL winner rule"
+switch,A2C,V5_Hybrid,-0.27,,,-0.36,-0.18666666666666665,"95% exploratory paired interval; independent reference, excluded from RL winner rule"
+switch,DDPG,V5_Hybrid,-0.1166666666666667,,,-0.18000000000000005,-0.06000000000000005,"95% exploratory paired interval; independent reference, excluded from RL winner rule"
+switch,TD3,V5_Hybrid,-0.09333333333333327,,,-0.15000000000000002,-0.043333333333333335,"95% exploratory paired interval; independent reference, excluded from RL winner rule"

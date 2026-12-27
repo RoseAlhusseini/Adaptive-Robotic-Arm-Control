@@ -1,0 +1,3 @@
+task,controller,gating,weighted_success,strong_disturbance_success,mean_final_error_m,mean_steps,mean_drops,overall_score
+switch,IK/PID + residual SAC (error),error,0.9700000000000001,0.9633333333333334,0.008997793842586317,71.16833333333332,0.0,0.9537804405889692
+switch,IK/PID,none,0.704074074074074,0.6766666666666666,0.009000525045846804,243.30166666666668,0.0,0.7267268742959418

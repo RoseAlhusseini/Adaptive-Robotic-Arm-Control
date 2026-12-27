@@ -1,0 +1,5 @@
+# Keep all approved scientific source/evidence bytes stable across platforms.
+* -text
+*.png binary
+*.gz binary
+*.npz binary

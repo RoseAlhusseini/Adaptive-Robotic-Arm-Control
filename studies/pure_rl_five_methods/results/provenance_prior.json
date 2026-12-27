@@ -1,0 +1,31 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "hardware": {
+    "cpu": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "logical_cpu_count": 12,
+    "cuda_available": false
+  },
+  "packages": {
+    "stable-baselines3": "2.8.0",
+    "gymnasium": "1.2.3",
+    "mujoco": "3.8.1",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "matplotlib": "3.10.9",
+    "torch": "2.12.0",
+    "imageio": "2.37.3",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "sha256": {
+    "five_methods_comparison/FULL_PROTOCOL_FROZEN.json": "e4668ab73f637e1d356f6d20ab198dc7acc8b4710059c9d5bf6dee385ea9e956",
+    "five_methods_comparison/run_comparison.py": "5ecaccac1962d48498e4ddaffa881c4e34e93aa5f3c4ad1570f9d92ce598df61",
+    "five_methods_comparison/analyze_results.py": "20902421965b9f1b2058557fbdac6b532370aaad47f4a32c800240c9689e4d18",
+    "five_methods_comparison/run_full_study.ps1": "fb93133daed38f4de423ec9ef338a7a7d4d61711a27084ec1ffa9f5d8ad7c0f8",
+    "five_methods_comparison/freeze_manifest.py": "b085a35ad73d2b4f5aea0aa73f869cfa260ae908514e859c9dbef6f08b8e2048",
+    "five_methods_comparison/write_full_report.py": "35ac0dcfe338becd88b4f76e3c13045a0bd42a7e6e7b4886b165f3b056e23886",
+    "task_envs.py": "671414cda55efb30e3ec544225fa2d39322cb70defce0a7fd9ce4d78ff3386f8",
+    "pickplace_env.py": "3edf7a13a972769a514cc3e338dd275e20d7f582748d4d3efa68c34293377116",
+    "hybrid_residual_rl_v2.py": "fc3bf23514b6e5e1ef9205d706fe1fefb83244a715919142e8925e746c12158f"
+  }
+}

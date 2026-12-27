@@ -1,0 +1,7 @@
+task,controller,episodes,successes,success_rate,mean_steps,mean_drops,detection_rate,diagnosis_accuracy,false_alarm_rate,mean_inference_ms
+pick_and_place,v5_adaptive,25,24,0.96,559.44,1.24,0.84,1.0,0.04,48.35068471601104
+pick_and_place,v5_fixed,25,24,0.96,572.8,1.32,0.84,1.0,0.04,46.711992635680126
+push,v5_adaptive,25,25,1.0,165.64,0.0,0.8,1.0,0.0,43.92066217667157
+push,v5_fixed,25,25,1.0,243.04,0.0,0.8,1.0,0.0,45.918261127366975
+switch,v5_adaptive,25,25,1.0,171.4,0.0,0.8,0.92,0.0,52.46181497928868
+switch,v5_fixed,25,25,1.0,173.2,0.0,0.8,0.96,0.0,52.1733861090616

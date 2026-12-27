@@ -1,0 +1,678 @@
+{
+  "date": "2026-10-26",
+  "contribution_status": "NOT_ACCEPTED",
+  "new_release_manifest_issued": false,
+  "review": "evidence/audit_report.json",
+  "handoff": null,
+  "full_as_tested_suite": "DELETED_RAW_RESULTS/v5_force_runtime/audit_1lttywi4",
+  "full_suite_scope": "As-tested snapshot predating final blind pre-grasp adapter",
+  "episodes": 45,
+  "native_successes": 44,
+  "faults": 36,
+  "faults_detected": 21,
+  "correct_fault_diagnoses": 8,
+  "nominal_false_alarms": 0,
+  "current_source_negative_regression": "DELETED_RAW_RESULTS/v5_force_runtime/audit_usndekld",
+  "current_severe_mass_cases": 3,
+  "current_severe_mass_detections": 0,
+  "current_severe_mass_diagnoses": 0,
+  "timing_alignment_proof": "DELETED_RAW_RESULTS/v5_force_dynamics/timing_alignment_proof.json",
+  "models": "runs/v5_force_dynamics_v5",
+  "payload_load_probe": "results/v5_payload_load/payload_load_probe_20261025.json",
+  "payload_load_probe_scope": "Pick-only development cue; 23 nominal calibration episodes, 12 new fixed-control faults; not integrated and no adaptation benefit established",
+  "payload_load_probe_nominal_successes": "23/23",
+  "payload_load_probe_heldout_nominal_false_alarms": "0/1",
+  "payload_load_probe_fault_successes": "10/12",
+  "payload_load_probe_mass_detections": "2/3; moderate mass had no valid supported measurement",
+  "payload_load_probe_combined_detections": "3/3; not distinguished from mass",
+  "payload_load_probe_friction_actuator_false_alarms": "0/6",
+  "payload_load_rf_new_seed_accuracy": "6/11 valid supported fault episodes; combined 0/3",
+  "payload_load_rf_ablation": "No top-1 improvement; combined remains predicted as actuator in 3/3",
+  "friction_rf_nominal_calibration_threshold": 0.8201931346299944,
+  "relative_slip_probe": "Rejected: held-out nominal drift 4.95 mm exceeds 4.63 mm threshold; mild/moderate friction missed",
+  "component_fusion_candidate": "Pick-only arm torque + measured payload load with separately calibrated thresholds; rejected by independent 15-episode audit: 10/15 passed, 1/3 nominal false alarms, friction detected 0/3, combined diagnosis 2/3",
+  "component_fusion_calibration": "39 nominal episodes; arm threshold 12.62364, load threshold 6.77233; independent heldout validation then produced 1 false alarm in 3 fresh nominal episodes",
+  "component_fusion_audit": "DELETED_RAW_RESULTS/v5_force_runtime/audit_a7zf4_0m",
+  "component_fusion_audit_episodes": 15,
+  "component_fusion_audit_passed": 10,
+  "component_fusion_audit_native_successes": "14/15",
+  "component_fusion_audit_faults_detected": "9/12",
+  "component_fusion_audit_correct_diagnoses": "8/12",
+  "component_fusion_audit_nominal_false_alarms": "1/3",
+  "paired_adaptation_audit": "DELETED_RAW_RESULTS/v5_force_runtime/audit_vabfmhfy/paired_adaptation_comparison.json",
+  "paired_adaptation_result": "12 paired pick episodes; pre-intervention prefixes matched 12/12; fixed and adaptive each passed 11/12; zero net improvement and zero regressions; severe friction failed in both",
+  "additional_nominal_collection": "DELETED_RAW_RESULTS/v5_force_dynamics/collection_p8xn11q6",
+  "additional_nominal_episodes": "37/37 native successes: 12 each for push and switch, 13 for pick_and_place",
+  "force_conditioned_observer_probe": "probe_v5_force_conditioned_observer.py; Ridge diagnostic probe, not the release SINDy/Neural ODE implementation",
+  "force_conditioned_probe_3_train": "results/v5_force_conditioned_probe_20261025.json; detection kinematic vs force-conditioned: pick 0/12 vs 3/12, push 3/12 vs 3/12, switch 6/12 vs 6/12",
+  "force_conditioned_probe_15_train": "results/v5_force_conditioned_probe_15train_20261025.json; detection kinematic vs force-conditioned: pick 0/12 vs 1/12, push 3/12 vs 4/12, switch 6/12 vs 6/12",
+  "force_conditioned_probe_evidence_scope": "Diagnostic only: fault episodes were previously used in the development review and are not an untouched final test; no release or novelty claim",
+  "force_conditioned_model_candidate": "runs/v5_force_conditioned_v1; experimental next-state SINDy/NODE with current measured torque/contact force; not integrated with adaptive control",
+  "force_conditioned_final_audit": "results/v5_force_conditioned_final_audit_20261025.json",
+  "force_conditioned_final_audit_collection": "DELETED_RAW_RESULTS/v5_force_dynamics/collection_765lktr4",
+  "force_conditioned_final_audit_scope": "36 new-seed faults; 3 severities x 4 causes x 3 tasks; frozen model; no threshold retuning",
+  "force_conditioned_final_detection": "21/36",
+  "force_conditioned_final_correct_diagnoses": "5/36; mass 0/9, friction 0/9, actuator 3/9, combined 2/9",
+  "force_conditioned_final_native_success": "35/36",
+  "force_conditioned_final_calibration_false_alarms": "0/57 episodes across three task calibrations",
+  "force_conditioned_final_adaptation": "Not enabled; no paired benefit established; diagnosis quality insufficient for intervention",
+  "physical_observability_analysis": "results/v5_physical_observability_development.json",
+  "component_observability_probe": "results/v5_component_observability_development.json",
+  "abstention_gate_module": "v5_observability_abstention.py; experimental utility, not integrated into reviewed controller",
+  "pick_load_cue": "19/19 reserved calibration episodes observable; development cue fusion 20/24 detected and 18/24 correct on pick; distinguishes load elevation from nominal but mass/combined use a second arm cue",
+  "push_friction_cue": "Calibrated on 19 eligible nominal episodes after collection_ef_qdkrx, but the cue did not improve push diagnosis; floor friction alarm absent in all 24 development faults",
+  "switch_press_cue": "Calibrated on 19 eligible nominal episodes after collection_ef_qdkrx; force cue fired in only 4/24 development faults and did not identify cause",
+  "blockers": [
+    "load/friction model validity and diagnostic coverage",
+    "independent nominal false alarm under component-fusion thresholds",
+    "force-conditioned monitoring did not generalize across all three tasks",
+    "new untouched evaluation set required after any future method revision",
+    "force-conditioned frozen candidate misses diagnosis and task-success requirements",
+    "combined-cause identification",
+    "native pick friction failure",
+    "independent paired intervention benefit",
+    "full regression of final source before any positive release",
+    "causal 10-sample switch RF still diagnoses only 6/11 measurable cases after abstention and no combined faults; needs more coverage, nominal false-alarm audit, integration and paired intervention evidence"
+  ],
+  "additional_nominal_collection_pick_complete": "DELETED_RAW_RESULTS/v5_force_dynamics/collection_4chv1rei",
+  "additional_push_switch_nominal_collection": "DELETED_RAW_RESULTS/v5_force_dynamics/collection_ef_qdkrx; 20/20 native successes, 10 each push and switch",
+  "updated_push_switch_eligibility": "22 nominal push episodes meet 100 sliding/contact samples; 21 nominal switch episodes meet 30 moving-contact samples when pooling the reserved calibration episodes with collection_ef_qdkrx",
+  "updated_component_observability_probe": "results/v5_component_observability_development.json; 20/24 pick alarms and 18/24 correct diagnoses, push 12/24 alarms and 0 diagnoses, switch 12/24 alarms and 0 diagnoses; pick severe friction is sometimes mislabeled actuator",
+  "bounded_excitation_probe": "collect_v5_excitation_probe.py; fixed-control pilot successful 2/2 native tasks, but push yielded only 146 qualified sliding samples and switch pulse yielded 12-22 qualified moving-contact samples, below the 30-sample rule; not expanded or integrated",
+  "switch_contact_balance_probe": "probe_v5_switch_contact_balance.py; force-balance features fitted from measured button position, velocity, finite-difference acceleration and contact force; RF trained on 22 episodes from two development roots, scored 7/12 (58.3%) on a distinct 13M-seed collection; not calibrated/integrated and not untouched final evidence",
+  "switch_contact_balance_report": "results/v5_switch_contact_balance_development.json",
+  "latest_switch_excitation_pilot": "DELETED_RAW_RESULTS/v5_force_dynamics/excitation_probe_557i3e01; safe near-threshold pulse had native success 1/1 and 23 valid moving-contact samples; below original 30-sample criterion, no scale-up",
+  "switch_contact_balance_training_collection": "DELETED_RAW_RESULTS/v5_force_dynamics/collection_a48kqu91; 36/36 task successes, 9 episodes each for mass, friction, actuator and combined with three severities",
+  "switch_contact_balance_candidate": "runs/v5_switch_contact_balance_development/model.joblib; frozen RF trained on 58 fault episodes, plus measured force-balance features",
+  "switch_contact_balance_development_13m": "results/v5_switch_contact_balance_development_58train.json; 9/12 (75%) on 13M, development/tuning set",
+  "switch_contact_balance_frozen_16m": "results/v5_switch_contact_balance_16m_evaluation.json; 9/12 correct, 12/12 native task successes on a newly collected seed set after freezing the model; per-cause actuator 3/3, combined 3/3, friction 2/3, mass 1/3",
+  "switch_contact_balance_scope": "Switch task only; no nominal false-alarm calibration, confidence/abstention validation, integration into V5, or paired intervention benefit; not release acceptance",
+  "switch_contact_balance_abstention_review": "results/v5_switch_contact_balance_abstention_review.json; full-phase version, both 13M and 16M emitted 4/12 diagnoses, all correct; 33% coverage",
+  "switch_contact_balance_abstention_scope": "Confidence policy reduces wrong emitted labels but leaves low diagnosis coverage and abstains on combined faults; no normal-trigger/false-alarm calibration, V5 integration or intervention benefit",
+  "switch_contact_balance_10sample_candidate": "runs/v5_switch_contact_balance_10sample/model.joblib; frozen RF trained on 58 switch faults; features use only first 10 measured moving-contact samples and causal backward-difference acceleration",
+  "switch_contact_balance_10sample_preliminary": "16M: 10/11 measurable diagnoses correct (90.9%), 12/12 native task successes; 13M: 8/11 correct (72.7%); these were development sets",
+  "switch_contact_balance_10sample_frozen_17m": "results/v5_switch_contact_balance_10sample_17m.json; 10/11 measurable classifications correct (90.9%), 12/12 native task successes, frozen before evaluation on 17M",
+  "switch_contact_balance_10sample_abstention_17m": "results/v5_switch_contact_balance_10sample_abstention_17m.json; OOF thresholds from training only yielded 6/11 diagnoses, 6 correct and 0 incorrect; coverage 54.5% among measurable episodes; actuator 2/3, friction 3/3, mass 1/3, combined 0/3",
+  "force_balance_candidate": {
+    "status": "NOT_ACCEPTED",
+    "report": "results/v5_force_balance_candidate_13m_screen.json",
+    "scope": "Exploratory matched state-only versus force-conditioned model comparison; 36 fault episodes only (12 per task), no independent normal episodes, no adaptive intervention comparison.",
+    "sampling": "RF development screen used 500 evenly spaced samples per episode, 120 trees, max_depth 14, identical settings across both ablations.",
+    "state_only": "13/36 faults detected; 3/36 correct diagnoses; native success 35/36",
+    "force_conditioned": "14/36 faults detected; 4/36 correct diagnoses; native success 35/36",
+    "cause_detection_force_conditioned": {
+      "mass": "1/9",
+      "friction": "1/9",
+      "actuator": "6/9",
+      "combined": "6/9"
+    },
+    "cause_correct_force_conditioned": {
+      "mass": "0/9",
+      "friction": "0/9",
+      "actuator": "4/9",
+      "combined": "0/9"
+    },
+    "normal_false_alarm_evaluation": "Unavailable: audit collection has no normal episodes. The 0/19 calibration alarms per task are in-sample calibration results, not independent false-alarm estimates.",
+    "paired_adaptation_benefit": "Not evaluated; no intervention authority granted.",
+    "conclusion": "Force conditioning yielded only one additional alarm and one additional correct diagnosis versus state-only on the same development audit; insufficient for adoption and not an independent release test."
+  },
+  "force_balance_candidate_independent_audit": {
+    "status": "REJECTED",
+    "report": "results/v5_force_balance_candidate_19m_blind_screen.json",
+    "fault_root": "DELETED_RAW_RESULTS/v5_force_dynamics/collection_xas2b1d9",
+    "normal_root": "DELETED_RAW_RESULTS/v5_force_dynamics/collection_5o5a4m0q",
+    "protocol": "Frozen mechanical models and threshold calibration; RF refit deterministically only from predeclared development roots with fixed evaluator settings. New audit roots were not used for model/RF fitting or threshold calibration.",
+    "episodes": "36 new faults (4 causes x 3 severities x 3 tasks) + 57 independent normal episodes (19/task)",
+    "summary": {
+      "state_only": {
+        "faults_detected": "14/36",
+        "correct_diagnoses": "4/36",
+        "independent_normal_false_alarms": "2/57",
+        "native_success": "92/93",
+        "by_cause": {
+          "mass": {
+            "detected": "1/9",
+            "correct": "0/9"
+          },
+          "friction": {
+            "detected": "1/9",
+            "correct": "0/9"
+          },
+          "actuator": {
+            "detected": "6/9",
+            "correct": "4/9"
+          },
+          "combined": {
+            "detected": "6/9",
+            "correct": "0/9"
+          }
+        },
+        "by_task": {
+          "pick_and_place": {
+            "faults_detected": "0/12",
+            "correct_diagnoses": "0/12",
+            "normal_false_alarms": "0/19"
+          },
+          "push": {
+            "faults_detected": "6/12",
+            "correct_diagnoses": "2/12",
+            "normal_false_alarms": "1/19"
+          },
+          "switch": {
+            "faults_detected": "8/12",
+            "correct_diagnoses": "2/12",
+            "normal_false_alarms": "1/19"
+          }
+        }
+      },
+      "force_conditioned": {
+        "faults_detected": "15/36",
+        "correct_diagnoses": "5/36",
+        "independent_normal_false_alarms": "9/57",
+        "native_success": "92/93",
+        "by_cause": {
+          "mass": {
+            "detected": "2/9",
+            "correct": "0/9"
+          },
+          "friction": {
+            "detected": "1/9",
+            "correct": "0/9"
+          },
+          "actuator": {
+            "detected": "6/9",
+            "correct": "5/9"
+          },
+          "combined": {
+            "detected": "6/9",
+            "correct": "0/9"
+          }
+        },
+        "by_task": {
+          "pick_and_place": {
+            "faults_detected": "0/12",
+            "correct_diagnoses": "0/12",
+            "normal_false_alarms": "0/19"
+          },
+          "push": {
+            "faults_detected": "7/12",
+            "correct_diagnoses": "3/12",
+            "normal_false_alarms": "2/19"
+          },
+          "switch": {
+            "faults_detected": "8/12",
+            "correct_diagnoses": "2/12",
+            "normal_false_alarms": "7/19"
+          }
+        }
+      }
+    },
+    "hashes": {
+      "evaluator_sha256": "9edf615f8720a28bbc9ffa9e8a985134ed525da2b373df1eb44912e4d5e8bb6d",
+      "model_implementation_sha256": "02e7199532fed8b40b62a18af4efd1f111dbf1eb60775af75c9b45d75fec4934",
+      "evidence_implementation_sha256": "d2ffd66eb5cac2708162fd30812a8908e253fd1cc672eb7121fc26a5a07d7de6",
+      "fault_audit_provenance_sha256": "3edd1a772b7be29b5400893095646d7fd9c29d7c876ae22f43444b3302b0c95a",
+      "fault_audit_episodes_sha256": "0c37520160ba385ea8c9bdb7391b9e43c34fd1d1ecda17801f9d5ecb564ffb85",
+      "normal_audit_roots": {
+        "source-workspace/results/v5_force_dynamics/collection_5o5a4m0q": {
+          "provenance_sha256": "9a2ac3398e927ff6ce1c68090b0a0fc6b5662d673efe461873f493edf7bc8033",
+          "episodes_sha256": "c426f7d5cd5d3ed13f2383841a5ce5ec7d876844ea6db5fded0f0a8a49a85a48"
+        }
+      },
+      "rf_samples_per_episode": 500,
+      "rf_estimators": 120,
+      "rf_max_depth": 14
+    },
+    "conclusion": "Force-conditioned model has 9/57 independent normal false alarms, 15/36 detections and 5/36 correct diagnoses; state-only has 2/57, 14/36 and 4/36. Small detection/diagnosis gain does not offset sharply higher false alarms. No adaptation was enabled."
+  },
+  "task_physical_monitor_candidate": {
+    "status": "EXPERIMENTAL_NOT_ACCEPTED",
+    "implementation": "v5_task_physical_monitor.py; fit/evaluation: fit_v5_task_physical_monitor.py",
+    "models": "runs/v5_task_physical_monitor_dev/<task>/diagnoser.joblib",
+    "feature_methods": {
+      "pick_and_place": "measured supported carry load plus nominal-predictor arm torque residual",
+      "push": "measured floor sliding force ratio, horizontal balance mass fit and torque residual",
+      "switch": "first 10 valid moving-contact samples, force-balance coefficients and torque residual"
+    },
+    "calibration": "19 separate observable nominal episodes per task; 5% episode-risk max threshold; confidence below 0.55 abstains",
+    "development_13m": {
+      "collection": "DELETED_RAW_RESULTS/v5_force_dynamics/collection_765lktr4",
+      "faults_detected": "24/36",
+      "correct_diagnoses": "21/36",
+      "native_successes": "35/36",
+      "independent_normal_test": "none; false alarm estimate unavailable"
+    },
+    "development_19m": {
+      "report": "results/v5_task_physical_monitor_dev_19m.json",
+      "fault_collection": "DELETED_RAW_RESULTS/v5_force_dynamics/collection_xas2b1d9",
+      "normal_collection": "DELETED_RAW_RESULTS/v5_force_dynamics/collection_5o5a4m0q",
+      "faults_detected": "25/36",
+      "correct_diagnoses": "18/36",
+      "independent_normal_false_alarms": "4/57",
+      "native_successes": "92/93",
+      "ready_features": "92/93",
+      "per_cause": {
+        "mass": "8/9 detected, 7/9 correct",
+        "friction": "0/9 detected, 0/9 correct",
+        "actuator": "9/9 detected, 7/9 correct",
+        "combined": "8/9 detected, 4/9 correct"
+      },
+      "scope": "Development only: the 18M/19M measurements were examined while choosing features; do not call a final blinded release test."
+    },
+    "adaptive_intervention": "Not integrated or evaluated; no controller authority.",
+    "blockers": [
+      "friction remains unobservable/undetected in all three tasks",
+      "independent normal false alarms 4/57",
+      "combined-cause diagnosis only 4/9",
+      "fresh untouched final evaluation required",
+      "paired fixed/adaptive benefit and regression test missing"
+    ]
+  },
+  "bounded_friction_excitation_pilot": {
+    "status": "DEVELOPMENT_ONLY_NO_DIAGNOSIS_GAIN_ESTABLISHED",
+    "collector": "collect_v5_excitation_probe.py; bounded sinusoidal reference pulse in PUSH/PRESS; fixed-control rollouts",
+    "normal_collection": "DELETED_RAW_RESULTS/v5_force_dynamics/excitation_probe_j3r1m5ze",
+    "fault_collection": "DELETED_RAW_RESULTS/v5_force_dynamics/excitation_probe_cd1rx0_0",
+    "native_successes": "44/44",
+    "push_signal": "Sliding force-ratio ranges overlap: 19 normal episode medians 0.44?1.20; three friction severities 0.48?0.95.",
+    "switch_signal": "Early contact-balance fit available in 1/19 normal episodes with 10 samples, 3/19 with 20, 10/19 with 30; friction faults 0/3, 1/3, 2/3 respectively.",
+    "conclusion": "The tested pulse preserved native success but does not yet provide reliable friction identifiability."
+  },
+  "bounded_friction_excitation_v2": {
+    "status": "REJECTED_AS_INSUFFICIENT_FOR_DIAGNOSIS",
+    "collector": "collect_v5_friction_excitation_v2.py; 60-frame pulse, push amplitude 6mm, switch base press 11mm with 0.75mm oscillation",
+    "normal_collection": "DELETED_RAW_RESULTS/v5_force_dynamics/excitation_probe_0g3vrd3q",
+    "fault_collection": "DELETED_RAW_RESULTS/v5_force_dynamics/excitation_probe_hv7p6qkb",
+    "native_successes": "12/12 (6 normal and 6 friction episodes)",
+    "switch_balance_fit": "30-sample early force-balance fit: 1/3 normal, 0/3 friction episodes",
+    "push_projected_friction_ratio": "Normal pilot 0.17, 0.23, 0.62; friction mild/moderate/severe 0.085, 0.015, 0.460. Three episodes per group are exploratory only and show overlap/non-monotonicity.",
+    "conclusion": "Longer/deeper pulse preserved native task success but did not produce sufficient or separable friction evidence."
+  },
+  "task_physical_monitor_v2_full_press": {
+    "status": "DEVELOPMENT_ONLY_NOT_ACCEPTED",
+    "implementation": "v5_task_physical_monitor.py; fit_v5_task_physical_monitor.py; full measured PRESS force-balance fit for switch",
+    "models": "runs/v5_task_physical_monitor_v2_dev/<task>/diagnoser.joblib",
+    "development_13m": {
+      "report": "results/v5_task_physical_monitor_v2_dev_13m.json",
+      "faults_detected": "27/36",
+      "correct_diagnoses": "26/36",
+      "native_successes": "35/36",
+      "per_task": {
+        "pick_and_place": "9/12 detected; 9 correct",
+        "push": "7/12 detected; 6 correct",
+        "switch": "11/12 detected; 11 correct"
+      },
+      "normal_false_alarms": "not measured; this collection has no normal episodes"
+    },
+    "development_19m": {
+      "report": "results/v5_task_physical_monitor_v2_dev_19m.json",
+      "faults_detected": "29/36",
+      "correct_diagnoses": "26/36",
+      "independent_normal_false_alarms": "5/57",
+      "native_successes": "92/93",
+      "per_task": {
+        "pick_and_place": "9/12 detected; 8 correct; 2/19 normal alarms",
+        "push": "8/12 detected; 6 correct; 1/19 normal alarms",
+        "switch": "12/12 detected; 12 correct; 2/19 normal alarms"
+      },
+      "per_cause": {
+        "mass": "8/9 detected; 8/9 correct",
+        "friction": "3/9 detected; 3/9 correct, all switch",
+        "actuator": "9/9 detected; 8/9 correct",
+        "combined": "9/9 detected; 7/9 correct"
+      },
+      "scope": "Development-only; 18M/19M sensor records were inspected during feature design and are not an untouched final audit."
+    },
+    "limitations": [
+      "pick friction 0/3 and push friction 0/3 on the 19M development set",
+      "5/57 independent normal alarms",
+      "switch feature uses the completed PRESS phase and therefore does not yet demonstrate early online intervention",
+      "no paired adaptive-versus-fixed comparison",
+      "fresh untouched final audit required"
+    ]
+  },
+  "task_physical_monitor_v3_independent_audit": {
+    "status": "FAILED_FULL_SCOPE_ACCEPTANCE; frozen candidate not retuned on these seeds",
+    "report": "results/v5_task_physical_monitor_v3_independent_21m.json",
+    "fault_root": "DELETED_RAW_RESULTS/v5_force_dynamics/collection_xi2tz7zu",
+    "normal_root": "DELETED_RAW_RESULTS/v5_force_dynamics/collection_cho_xe_j",
+    "model_root": "runs/v5_task_physical_monitor_v3_dev",
+    "calibration": "38 observable nominal episodes/task (39 for pick); alpha=.025 conformal rank; independent audit collections are disjoint from RF training and threshold calibration",
+    "totals": {
+      "faults_detected": "26/36",
+      "correct_diagnoses": "22/36",
+      "independent_normal_false_alarms": "1/57",
+      "native_successes": "91/93"
+    },
+    "per_task": {
+      "pick_and_place": {
+        "faults_detected": "8/12",
+        "correct_diagnoses": "7/12",
+        "normal_false_alarms": "1/19",
+        "native_successes": "29/31 (19/19 normal, 10/12 fault)"
+      },
+      "push": {
+        "faults_detected": "7/12",
+        "correct_diagnoses": "4/12",
+        "normal_false_alarms": "0/19",
+        "native_successes": "31/31 (19/19 normal, 12/12 fault)"
+      },
+      "switch": {
+        "faults_detected": "11/12",
+        "correct_diagnoses": "11/12",
+        "normal_false_alarms": "0/19",
+        "native_successes": "31/31 (19/19 normal, 12/12 fault)"
+      }
+    },
+    "per_cause": {
+      "mass": "4/9 detected, 4/9 correct",
+      "friction": "4/9 detected, 4/9 correct",
+      "actuator": "9/9 detected, 8/9 correct",
+      "combined": "9/9 detected, 6/9 correct"
+    },
+    "limitations": [
+      "one independent normal alarm",
+      "10/36 faults not detected",
+      "14/36 faults lack correct diagnosis",
+      "two native task failures, both in pick_and_place",
+      "not integrated into runtime control",
+      "switch feature uses full PRESS phase; online intervention timing not established",
+      "no paired adaptive benefit experiment"
+    ],
+    "provenance_hashes": {
+      "evaluator_sha256": "c4fd3536733e566fe2f6605907f7a479a5d9d8252c59f9e1a0ccf228c3d47081",
+      "feature_sha256": "b5aeaff073a5a04c9641593e327a50f21d5e816d4d5fa105d279660f596a2402",
+      "fault_root_provenance_sha256": "08875692181518baceee0dc681fb96ddf6ac16dabf697a2880584acc0ef96910",
+      "fault_root_episodes_sha256": "133f11e4bfa8dab6db1a79e41fb9e72ef80cced1730f9cd3f2fd8137dc010552",
+      "normal_root_provenance_sha256": "9d6838e1f4b4e30b57b555e33c7773ff257a8cdb0cbe9e6188137056d4c465f6",
+      "normal_root_episodes_sha256": "9005b162433da828c4b93a4b61d8e5e1df3fd36673937f04fbe57ee0a91da2a9",
+      "models_root_sha256": {
+        "source-workspace/runs/v5_task_physical_monitor_v3_dev/pick_and_place/diagnoser.joblib": "22ff986b2afeea074afe82b6fbf1306418a79046af09f00f15f1d729aa0f6b85",
+        "source-workspace/runs/v5_task_physical_monitor_v3_dev/push/diagnoser.joblib": "bd150679fadb8ca42b551c18d8d2f6a2c6d6fbae4de2c6119ab1fe684122c39c",
+        "source-workspace/runs/v5_task_physical_monitor_v3_dev/switch/diagnoser.joblib": "ab715e2458d8bc43012e99916a69ac05d5acf644d0a75e6636b61f146acf8ef6"
+      }
+    }
+  },
+  "task_physical_monitor_v4_independent_audit": {
+    "status": "FAILED_FULL_SCOPE_ACCEPTANCE; frozen candidate; no retuning on audit seeds",
+    "report": "results/v5_task_physical_monitor_v4_independent_24m.json",
+    "fault_root": "DELETED_RAW_RESULTS/v5_force_dynamics/collection_mljipj17",
+    "normal_root": "DELETED_RAW_RESULTS/v5_force_dynamics/collection_fpdge2ek",
+    "model_root": "runs/v5_task_physical_monitor_v4_dev",
+    "pick_cue": "Measured pregrasp floor-sliding count plus force ratio; trigger requires >=50 samples and median ratio <0.2. This calibrated on development normals but did not repeat for the 24M severe-pick-friction episode (15 valid samples, ratio 1.199).",
+    "totals": {
+      "faults_detected": "26/36",
+      "correct_diagnoses": "22/36",
+      "independent_normal_false_alarms": "0/57",
+      "native_successes": "92/93"
+    },
+    "per_task": {
+      "pick_and_place": {
+        "faults_detected": "9/12",
+        "correct_diagnoses": "8/12",
+        "normal_false_alarms": "0/19",
+        "native_successes": "30/31"
+      },
+      "push": {
+        "faults_detected": "6/12",
+        "correct_diagnoses": "4/12",
+        "normal_false_alarms": "0/19",
+        "native_successes": "31/31"
+      },
+      "switch": {
+        "faults_detected": "11/12",
+        "correct_diagnoses": "10/12",
+        "normal_false_alarms": "0/19",
+        "native_successes": "31/31"
+      }
+    },
+    "per_cause": {
+      "mass": "6/9 detected, 6/9 correct",
+      "friction": "3/9 detected, 3/9 correct",
+      "actuator": "8/9 detected, 5/9 correct",
+      "combined": "9/9 detected, 8/9 correct"
+    },
+    "limitations": [
+      "10/36 fault cases were missed",
+      "14/36 fault diagnoses were wrong or unknown",
+      "one native pick failure",
+      "pick friction cue failed to repeat across seeds due insufficient sliding excitation",
+      "push mass/friction diagnosis remains weak",
+      "switch uses whole PRESS phase rather than validated early intervention",
+      "not integrated into V5 controller",
+      "no paired intervention benefit test"
+    ],
+    "provenance_hashes": {
+      "evaluator_sha256": "758cfd8166540986571b465a99efced10b2bc8ceaf00320feb572459bfb80293",
+      "feature_sha256": "6b4ba9d9064fc2b7d29b2e2d2d8916e8deffc126721772d9dad5d8626c258508",
+      "fault_root_provenance_sha256": "77d9a561d8a0966b910f5693eff9bd90d4fee01ba5d37538f1030739da611226",
+      "fault_root_episodes_sha256": "b60533a167f0336ea3dd6c7308649b3a204e8d275fbac849340fedfa2e833e52",
+      "normal_root_provenance_sha256": "6095671615d3547778c910933490dad87a64b53b12b0627f4574bbde70915eb2",
+      "normal_root_episodes_sha256": "57ffc8c7aed7cb24d36bf86bd6e23d013f1d46fa0d42c28206bdfbe8e5a1ed7d",
+      "models_root_sha256": {
+        "source-workspace/runs/v5_task_physical_monitor_v4_dev/pick_and_place/diagnoser.joblib": "9c8622b9a1d847c52e600fb02aacbc1ebd6449f16e73d8e9cd29d57bfebd23dd",
+        "source-workspace/runs/v5_task_physical_monitor_v4_dev/push/diagnoser.joblib": "b33a149f4ec4646e4c4ab1ebf57556ece78a2b0e88b069acab4e3fddaf93e3b1",
+        "source-workspace/runs/v5_task_physical_monitor_v4_dev/switch/diagnoser.joblib": "2f8cc18ef82bcd9374e8793aa5ce97d6cd1832c63767206073bd6f088ec43586"
+      }
+    }
+  },
+  "pick_pregrasp_friction_probe_pilot_v1_unapplied": {
+    "status": "INCONCLUSIVE_PROBE_NOT_APPLIED; development only; not integrated",
+    "report_root": "DELETED_RAW_RESULTS/v5_force_dynamics/pick_friction_probe_re_mu2jo",
+    "seeds": [
+      25000000,
+      25000001,
+      25000002
+    ],
+    "normal_native_successes": "3/3",
+    "probe_steps": "0/3 episodes",
+    "probe_completed": "0/3 episodes",
+    "interpretation": "Probe hook was bypassed; these rollouts do not measure probe-induced friction response and cannot support diagnosis.",
+    "decision": "NOT_ACCEPTED"
+  },
+  "pick_pregrasp_friction_probe_pilot_v2_matched": {
+    "status": "DEVELOPMENT_SIGNAL_ONLY; NOT_ACCEPTED; no model fit or adaptation test",
+    "report_root": "DELETED_RAW_RESULTS/v5_force_dynamics/pick_friction_probe_f3m6zsfg",
+    "seed_pairs": [
+      25400000,
+      25400001,
+      25400002
+    ],
+    "shift_injection_timing": "development-only scheduled pregrasp injection; differs from current release load-gated pick-friction timing",
+    "normal_native_successes": "3/3",
+    "friction_native_successes_by_severity": {
+      "mild": "1/1",
+      "moderate": "1/1",
+      "severe": "0/1"
+    },
+    "median_tangential_normal_force_ratio": {
+      "normal": [
+        1.2,
+        1.2,
+        0.963
+      ],
+      "matched_friction": [
+        0.96,
+        0.72,
+        0.12
+      ]
+    },
+    "contact_sample_counts": {
+      "normal": [
+        11,
+        9,
+        15
+      ],
+      "matched_friction": [
+        7,
+        11,
+        13
+      ]
+    },
+    "interpretation": "The probe runs in the environment step and measures force response. Moderate/severe signals separate in this tiny pilot; mild overlaps normal variation. Fresh independent evaluation and causal adaptation benefit remain untested.",
+    "decision": "NOT_ACCEPTED"
+  },
+  "pick_pregrasp_friction_probe_extended_offset_trial": {
+    "status": "REJECTED_DEVELOPMENT_VARIANT; interrupted after nominal failure; not integrated",
+    "report_root": "DELETED_RAW_RESULTS/v5_force_dynamics/pick_friction_probe_l26vsv6o",
+    "configuration": "3 mm one-sided pad offset; extended 64-step dither",
+    "episodes_recorded": 4,
+    "normal_successes": "3/4",
+    "normal_failure": "seed 25500002: 1200 steps, one drop, one recovery; generic detector false alarm",
+    "interpretation": "The offset/duration extension can disrupt nominal pick performance. Remaining episodes were stopped before fault runs. Default collector was reverted to centered 32-step dither.",
+    "decision": "REJECTED; no release integration"
+  },
+  "pick_pregrasp_friction_probe_centered_recheck": {
+    "status": "REJECTED_FOR_RUNTIME; development-only scheduled pregrasp friction injection",
+    "report_root": "DELETED_RAW_RESULTS/v5_force_dynamics/pick_friction_probe_o2uv3fja",
+    "matched_seeds": [
+      25600000,
+      25600001,
+      25600002
+    ],
+    "normal_native_successes": "3/3",
+    "friction_native_successes_by_severity": {
+      "mild": "1/1",
+      "moderate": "1/1",
+      "severe": "0/1"
+    },
+    "valid_floor_friction_probe_pairs": "1/3; mild only",
+    "moderate_severe": "No samples with both object-pad contact and floor-normal force inside the dither window",
+    "decision": "The centered probe is not consistently observable; do not integrate."
+  },
+  "pick_runtime_slip_observer_adaptation_ab": {
+    "status": "EVALUATED_ON_3_MATCHED_PICK_SEEDS; incomplete, not accepted",
+    "seeds": [
+      25700000,
+      25700001,
+      25700002
+    ],
+    "runtime_injection_timing": "unchanged load-gated pick friction injection; no probe",
+    "calibration": {
+      "enabled": true,
+      "slip_speed_threshold_m_s": 0.014581714266081397,
+      "confirm_checks": 3
+    },
+    "fixed_control": {
+      "normal_successes": "3/3",
+      "normal_false_alarms": "0/3",
+      "friction_mild": {
+        "success": "1/1",
+        "confirmed": false,
+        "diagnosis": "none"
+      },
+      "friction_moderate": {
+        "success": "1/1",
+        "confirmed": false,
+        "diagnosis": "none"
+      },
+      "friction_severe": {
+        "success": "0/1",
+        "confirmed": true,
+        "diagnosis": "friction",
+        "detection_step": 325
+      }
+    },
+    "adaptive_control": {
+      "friction_mild_success": "1/1",
+      "friction_moderate_success": "1/1",
+      "friction_severe_success": "0/1",
+      "severe_shift_adaptation_active_fraction": 0.9983,
+      "benefit": "No native-success improvement in these matched seeds."
+    },
+    "interpretation": "The production-timing observer detects severe pick friction only. Mild/moderate diagnosis and useful recovery remain unsolved.",
+    "decision": "NOT_ACCEPTED"
+  },
+  "latest_force_refit_audit": {
+    "status": "NOT_ACCEPTED",
+    "candidate_models": "runs/v5_force_dynamics_refit_18m21m23m",
+    "nominal_training_validation_calibration": {
+      "collections": [
+        "DELETED_RAW_RESULTS/v5_force_dynamics/collection_5o5a4m0q",
+        "DELETED_RAW_RESULTS/v5_force_dynamics/collection_cho_xe_j",
+        "DELETED_RAW_RESULTS/v5_force_dynamics/collection_fpdge2ek"
+      ],
+      "episodes_per_task": "10 train / 1 validation / 19 calibration",
+      "roles_disjoint": true
+    },
+    "rf_fault_training_collection": "DELETED_RAW_RESULTS/v5_force_dynamics/collection_mljipj17",
+    "independent_seed_base": 26000000,
+    "fixed_audit": "DELETED_RAW_RESULTS/v5_force_runtime/audit_ia0wcavz",
+    "adaptive_audit": "DELETED_RAW_RESULTS/v5_force_runtime/audit_p2u8nmpb",
+    "paired_comparison": "DELETED_RAW_RESULTS/v5_force_runtime/audit_p2u8nmpb/paired_adaptation_comparison.json",
+    "independent_audit_metrics": {
+      "episodes": 45,
+      "native_successes": "44/45",
+      "fault_detections": "20/36",
+      "correct_fault_diagnoses": "5/36",
+      "nominal_false_alarms": "1/9",
+      "full_criteria_passes": "13/45",
+      "mass_detection": "0/9",
+      "friction_detection": "2/9",
+      "friction_correct_diagnosis": "0/9",
+      "actuator_detection": "9/9",
+      "combined_detection": "9/9"
+    },
+    "paired_adaptation_metrics": {
+      "matched_episodes": 45,
+      "pre_intervention_prefix_matches": "45/45",
+      "native_success_fixed_vs_adaptive": "44/45 vs 44/45",
+      "budgeted_success_fixed_vs_adaptive": "44/45 vs 44/45",
+      "fault_detections_fixed_vs_adaptive": "20/36 vs 20/36",
+      "correct_diagnoses_fixed_vs_adaptive": "5/36 vs 5/36",
+      "step_change_interpretation": "One apparent 146-step improvement followed a false detection at step 1, 19 steps before actuator injection. Excluding it, the five other changed episodes used 8 more steps in aggregate; no demonstrated robust task benefit."
+    },
+    "release_manifest_issued": false,
+    "baseline_runtime_check": "Historical V5 baseline runtime check remains separate and unchanged; it does not validate this candidate."
+  },
+  "latest_release_revalidation": {
+    "status": "NOT_ACCEPTED; no manifest issued",
+    "current_core_sha256": "ff3ea456cc3b2ecce632fe1959a105dbd7b74e0a02950479b3ea2ea6002af815",
+    "dynamics_release_manifest": "v5_dynamics_release.json (PASS; scope is V5 dynamics regression, not learned-force release)",
+    "reviewed_policy_check": "The original v5_reviewed_policies.json pins core SHA 36b63210... and fails against current SHA ff3ea456...",
+    "revalidation_attempt": "Temporarily repinned policy registry to current core; check passed, then smoke halted on push advisory assets pinned to old core SHA 56e0cefde0431a04868628f42b9d82d436e9bebf8207f4f17a34fb7dacc0c89e. Temporary registry/checker changes were reverted.",
+    "smoke_report": "results/v5_reviewed_three_task_integration_revalidated/integration_r1673ow8/integration.json",
+    "scope": "Pick normal/actuator paired smoke passed; push/switch integration was not completed. Residual assist assets require source-aligned retraining or a separately justified migration and complete smoke revalidation.",
+    "force_release_validator": "DELETED_RAW_RESULTS/v5_force_runtime/audit_p2u8nmpb/force_acceptance.json",
+    "force_release_validator_result": "NOT_ACCEPTED: 44/45 native successes, one nominal false alarm, 20/36 faults detected, 5/36 correctly diagnosed, no paired task-success benefit; many episodes received no supported intervention diagnosis."
+  },
+  "latest_baseline_dynamics_check": {
+    "date": "2026-10-26",
+    "command": ".venv\\Scripts\\python.exe -B .\\validate_v5_dynamics_runtime.py --check",
+    "result": "PASS",
+    "episodes": "45/45",
+    "checks": "task, detection, diagnosis, budgets and asset hashes",
+    "scope": "V5 dynamics baseline only; does not accept learned-force candidate or residual-SAC assist package"
+  },
+  "deleted_force_raw_results": {
+    "by_user_request": true,
+    "folders": [
+      "results/v5_force_dynamics",
+      "results/v5_force_runtime"
+    ],
+    "summary_retained": "results/_archive_v5_unapproved_20261026/v5_force_audit_summary",
+    "raw_transitions_and_trace_files_retained": false
+  },
+  "archived_unaccepted_rl_training": {
+    "archive": "archive/v5_unaccepted_rl_training",
+    "files_moved": 5,
+    "reason": "The associated manifest describes training implementation only, with no new trained weights or benefit claim; this branch is not referenced by the current reviewed-policy runtime."
+  },
+  "review_scope": "Read-only source audit; it explicitly does not claim V5 is complete or accept the force-adaptation contribution.",
+  "unaccepted_switch_experiments": {
+    "status": "removed_from_active_workspace",
+    "evidence": [
+      "evidence/reports/switch_component_calibration_report.json",
+      "evidence/reports/switch_encoder_phase_model_report.json"
+    ],
+    "reason": "Development branch did not detect friction on its validation set and showed no adaptation-benefit result."
+  },
+  "cleanup_v5_history_experiment": {
+    "status": "archived_outside_project_root",
+    "archive": "archive/v5_pruned_history_assets/v5_history_experiment",
+    "policy_weights_changed": false,
+    "reviewed_registry_changed": false,
+    "reason": "Historical non-runtime training cache is retained for provenance. The accepted-policy checker verifies its original hashes from the archive."
+  },
+  "v5_assist_dynamics_data_retained_reason": "Runtime monitor assets for reviewed Push/Switch assist policies; included in release hashes and used by v5_assist_dynamics.py."
+}

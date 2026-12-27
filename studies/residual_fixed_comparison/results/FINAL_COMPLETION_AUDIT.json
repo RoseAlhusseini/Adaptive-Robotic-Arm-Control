@@ -1,0 +1,272 @@
+{
+  "full_manifest_files": 51,
+  "manifest_rows": 859,
+  "expected_cases_from_final_records": 859,
+  "mp4_files": 859,
+  "partial_mp4_files": 0,
+  "missing_or_empty_targets": [],
+  "duplicate_manifest_cases": [],
+  "total_mp4_bytes": 959745636,
+  "drive_c_free_bytes": 8842252288,
+  "per_manifest": [
+    {
+      "manifest": "runs\\full\\residual\\pick_and_place\\A2C\\seed_11\\video_cases.csv",
+      "cases": 18
+    },
+    {
+      "manifest": "runs\\full\\residual\\pick_and_place\\A2C\\seed_22\\video_cases.csv",
+      "cases": 15
+    },
+    {
+      "manifest": "runs\\full\\residual\\pick_and_place\\A2C\\seed_33\\video_cases.csv",
+      "cases": 16
+    },
+    {
+      "manifest": "runs\\full\\residual\\pick_and_place\\DDPG\\seed_11\\video_cases.csv",
+      "cases": 18
+    },
+    {
+      "manifest": "runs\\full\\residual\\pick_and_place\\DDPG\\seed_22\\video_cases.csv",
+      "cases": 16
+    },
+    {
+      "manifest": "runs\\full\\residual\\pick_and_place\\DDPG\\seed_33\\video_cases.csv",
+      "cases": 11
+    },
+    {
+      "manifest": "runs\\full\\residual\\pick_and_place\\IK_PID\\video_cases.csv",
+      "cases": 22
+    },
+    {
+      "manifest": "runs\\full\\residual\\pick_and_place\\PPO\\seed_11\\video_cases.csv",
+      "cases": 16
+    },
+    {
+      "manifest": "runs\\full\\residual\\pick_and_place\\PPO\\seed_22\\video_cases.csv",
+      "cases": 15
+    },
+    {
+      "manifest": "runs\\full\\residual\\pick_and_place\\PPO\\seed_33\\video_cases.csv",
+      "cases": 17
+    },
+    {
+      "manifest": "runs\\full\\residual\\pick_and_place\\SAC\\seed_11\\video_cases.csv",
+      "cases": 14
+    },
+    {
+      "manifest": "runs\\full\\residual\\pick_and_place\\SAC\\seed_22\\video_cases.csv",
+      "cases": 16
+    },
+    {
+      "manifest": "runs\\full\\residual\\pick_and_place\\SAC\\seed_33\\video_cases.csv",
+      "cases": 13
+    },
+    {
+      "manifest": "runs\\full\\residual\\pick_and_place\\TD3\\seed_11\\video_cases.csv",
+      "cases": 17
+    },
+    {
+      "manifest": "runs\\full\\residual\\pick_and_place\\TD3\\seed_22\\video_cases.csv",
+      "cases": 15
+    },
+    {
+      "manifest": "runs\\full\\residual\\pick_and_place\\TD3\\seed_33\\video_cases.csv",
+      "cases": 14
+    },
+    {
+      "manifest": "runs\\full\\residual\\push\\A2C\\seed_11\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\push\\A2C\\seed_22\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\push\\A2C\\seed_33\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\push\\DDPG\\seed_11\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\push\\DDPG\\seed_22\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\push\\DDPG\\seed_33\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\push\\IK_PID\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\push\\PPO\\seed_11\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\push\\PPO\\seed_22\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\push\\PPO\\seed_33\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\push\\SAC\\seed_11\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\push\\SAC\\seed_22\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\push\\SAC\\seed_33\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\push\\TD3\\seed_11\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\push\\TD3\\seed_22\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\push\\TD3\\seed_33\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\switch\\A2C\\seed_11\\video_cases.csv",
+      "cases": 33
+    },
+    {
+      "manifest": "runs\\full\\residual\\switch\\A2C\\seed_22\\video_cases.csv",
+      "cases": 33
+    },
+    {
+      "manifest": "runs\\full\\residual\\switch\\A2C\\seed_33\\video_cases.csv",
+      "cases": 38
+    },
+    {
+      "manifest": "runs\\full\\residual\\switch\\DDPG\\seed_11\\video_cases.csv",
+      "cases": 17
+    },
+    {
+      "manifest": "runs\\full\\residual\\switch\\DDPG\\seed_22\\video_cases.csv",
+      "cases": 23
+    },
+    {
+      "manifest": "runs\\full\\residual\\switch\\DDPG\\seed_33\\video_cases.csv",
+      "cases": 23
+    },
+    {
+      "manifest": "runs\\full\\residual\\switch\\IK_PID\\video_cases.csv",
+      "cases": 38
+    },
+    {
+      "manifest": "runs\\full\\residual\\switch\\PPO\\seed_11\\video_cases.csv",
+      "cases": 34
+    },
+    {
+      "manifest": "runs\\full\\residual\\switch\\PPO\\seed_22\\video_cases.csv",
+      "cases": 35
+    },
+    {
+      "manifest": "runs\\full\\residual\\switch\\PPO\\seed_33\\video_cases.csv",
+      "cases": 34
+    },
+    {
+      "manifest": "runs\\full\\residual\\switch\\SAC\\seed_11\\video_cases.csv",
+      "cases": 14
+    },
+    {
+      "manifest": "runs\\full\\residual\\switch\\SAC\\seed_22\\video_cases.csv",
+      "cases": 19
+    },
+    {
+      "manifest": "runs\\full\\residual\\switch\\SAC\\seed_33\\video_cases.csv",
+      "cases": 18
+    },
+    {
+      "manifest": "runs\\full\\residual\\switch\\TD3\\seed_11\\video_cases.csv",
+      "cases": 17
+    },
+    {
+      "manifest": "runs\\full\\residual\\switch\\TD3\\seed_22\\video_cases.csv",
+      "cases": 20
+    },
+    {
+      "manifest": "runs\\full\\residual\\switch\\TD3\\seed_33\\video_cases.csv",
+      "cases": 19
+    },
+    {
+      "manifest": "runs\\full\\residual\\V5_Hybrid\\pick_and_place\\video_cases.csv",
+      "cases": 11
+    },
+    {
+      "manifest": "runs\\full\\residual\\V5_Hybrid\\push\\video_cases.csv",
+      "cases": 10
+    },
+    {
+      "manifest": "runs\\full\\residual\\V5_Hybrid\\switch\\video_cases.csv",
+      "cases": 10
+    }
+  ],
+  "training_runs": 45,
+  "training_requested_steps_total": 13500000,
+  "training_actual_steps_total": 13500000,
+  "training_runs_not_at_target": [],
+  "learner_final_episode_rows": 4500,
+  "learner_final_rows_per_run_unique_seed_set": [
+    100
+  ],
+  "validation_selection_rows_total": 2700,
+  "validation_rows_per_run": [
+    60
+  ],
+  "reference_final_rows_by_task": {
+    "IK_PID": [
+      100,
+      100,
+      100
+    ],
+    "V5_Hybrid": [
+      100,
+      100,
+      100
+    ]
+  },
+  "frozen_manifest_verification": {
+    "entries": 19,
+    "matches": 15,
+    "mismatches": [
+      {
+        "path": "residual_hybrid_comparison_20261204\\run_comparison.py",
+        "expected": "a677272350fed29616cb85b392d332760d2b64c60beb5d5d7b7a5cf48d11c4d1",
+        "actual": "73453b7cfaac2f2b41857be7c47193e620f4803f4d57b102da2bbd4083ade495",
+        "matches": false
+      },
+      {
+        "path": "residual_hybrid_comparison_20261204\\evaluate_v5_reference.py",
+        "expected": "4f58c086b8b9f7798f24dfe1fd08eaca60f981e9292329eee675c59ff838fa47",
+        "actual": "07f06b20927300e801442ff4f1e70f094e0bda0d9b508a0484ecec3ec8d1d42f",
+        "matches": false
+      },
+      {
+        "path": "residual_hybrid_comparison_20261204\\run_full_study.ps1",
+        "expected": "161abafcd4cb4907d9d28887974892d6edb83a99185a8a1dbb236fa4bce5feda",
+        "actual": "967aeca66a752b6d25f39ae96b35c7514388c30eadaac2a40e7cf83613800f31",
+        "matches": false
+      },
+      {
+        "path": "residual_hybrid_comparison_20261204\\write_residual_report.py",
+        "expected": "c3e372128e6c4908cecf3c8b9461ad15ba87c360a208eba39f54119ed3699afc",
+        "actual": "14ef1c5c78d613b527530da982e26dcc24ecae493755ceee885afd8da1a5b827",
+        "matches": false
+      }
+    ],
+    "context": "Frozen protocol and benchmark/input assets matched. Four operational/report-generation scripts differ from their initial hashes; the resume, storage recovery, V5 replay, and report formatting fixes are recorded in RUN_INTERRUPTION_LOG.md. Actual run metadata confirms the frozen 45-run interaction budgets were met; final records were not regenerated for this video pass."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "base_seed": 3000000,
+  "episodes_per_shift": 5,
+  "tasks": [
+    "pick_and_place",
+    "push",
+    "switch"
+  ],
+  "shift_types": [
+    "normal",
+    "mass",
+    "friction",
+    "actuator",
+    "combined"
+  ],
+  "severity": "severe",
+  "controllers": [
+    "v5_fixed",
+    "v5_adaptive"
+  ],
+  "v5_source_sha256": "ff3ea456cc3b2ecce632fe1959a105dbd7b74e0a02950479b3ea2ea6002af815",
+  "run_started_local": "2026-10-26 16:54:41",
+  "elapsed_seconds": 2318.6,
+  "completed": true
+}

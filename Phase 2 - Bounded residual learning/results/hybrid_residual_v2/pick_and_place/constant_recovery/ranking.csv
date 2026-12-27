@@ -1,0 +1,3 @@
+task,controller,gating,weighted_success,strong_disturbance_success,mean_final_error_m,mean_steps,mean_drops,overall_score
+pick_and_place,IK/PID + recovery,none,0.9555555555555555,1.0,0.015179477177335218,503.90000000000003,1.1,0.9032527167919423
+pick_and_place,IK/PID + residual SAC (constant) + recovery,constant,0.9333333333333333,1.0,0.016639518130840872,507.42499999999995,1.075,0.8895501440668413

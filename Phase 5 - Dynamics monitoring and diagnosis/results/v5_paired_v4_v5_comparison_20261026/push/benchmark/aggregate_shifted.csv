@@ -1,0 +1,5 @@
+controller,shifted_success,shifted_final_error_m,shifted_drops,rl_intervention_rate,detection_rate,mean_detection_delay_steps,false_alarm_rate,diagnosis_accuracy,mean_diagnosis_confidence,mean_recovery_grace_activations,mean_controller_switches_after_shift,mean_post_shift_drop_count,mean_time_to_recover_after_shift,shift_adaptation_active_fraction,mean_inference_ms
+error,1.0,0.020230450495270495,0.0,1.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,4.9972084416554665
+pid,1.0,0.0206766368365991,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,3.8352841012649406
+v4,1.0,0.02151318470582491,0.0,0.3394604621667555,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,4.933490811431621
+v5,1.0,0.01983383385101599,0.0,0.7120093406012377,0.9166666666666666,62.0,0.0,0.9166666666666666,0.0,0.0,6.916666666666666,0.0,,0.8819859084246251,49.917645357102565

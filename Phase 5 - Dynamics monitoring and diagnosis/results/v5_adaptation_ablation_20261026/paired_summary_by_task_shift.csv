@@ -1,0 +1,16 @@
+task,shift,severity,paired_episodes,fixed_successes,adaptive_successes,success_delta_adaptive_minus_fixed_pp,steps_delta_adaptive_minus_fixed,fixed_detection_rate,adaptive_detection_rate,fixed_diagnosis_accuracy,adaptive_diagnosis_accuracy,fixed_false_alarm_rate,adaptive_false_alarm_rate
+pick_and_place,actuator,severe,5,5,5,0.0,-1.0,1.0,1.0,1.0,1.0,0.0,0.0
+pick_and_place,combined,severe,5,5,5,0.0,-2.6,1.0,1.0,1.0,1.0,0.0,0.0
+pick_and_place,friction,severe,5,4,4,0.0,-62.0,1.0,1.0,1.0,1.0,0.0,0.0
+pick_and_place,mass,severe,5,5,5,0.0,-1.2,1.0,1.0,1.0,1.0,0.0,0.0
+pick_and_place,normal,severe,5,5,5,0.0,0.0,0.2,0.2,1.0,1.0,0.2,0.2
+push,actuator,severe,5,5,5,0.0,-140.2,1.0,1.0,1.0,1.0,0.0,0.0
+push,combined,severe,5,5,5,0.0,-92.8,1.0,1.0,1.0,1.0,0.0,0.0
+push,friction,severe,5,5,5,0.0,-1.6,1.0,1.0,1.0,1.0,0.0,0.0
+push,mass,severe,5,5,5,0.0,-152.4,1.0,1.0,1.0,1.0,0.0,0.0
+push,normal,severe,5,5,5,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0
+switch,actuator,severe,5,5,5,0.0,-5.0,1.0,1.0,1.0,1.0,0.0,0.0
+switch,combined,severe,5,5,5,0.0,-4.8,1.0,1.0,1.0,0.8,0.0,0.0
+switch,friction,severe,5,5,5,0.0,0.8,1.0,1.0,1.0,1.0,0.0,0.0
+switch,mass,severe,5,5,5,0.0,0.0,1.0,1.0,0.8,0.8,0.0,0.0
+switch,normal,severe,5,5,5,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0

@@ -1,0 +1,18 @@
+[
+  {
+    "asset": "pure_rl_selected_checkpoints.zip",
+    "bytes": 103146898,
+    "sha256": "df39491692abd3c10b91e79f5bb46234329b3bd73c03e1ba819544752578aaea",
+    "files": 90,
+    "checkpoint_pairs": 45,
+    "integrity": "passed"
+  },
+  {
+    "asset": "residual_selected_checkpoints.zip",
+    "bytes": 105476439,
+    "sha256": "fc33e9ad76cb963047cbfd6ce951c208bc21680c159bffc5d6e80b485caeda78",
+    "files": 90,
+    "checkpoint_pairs": 45,
+    "integrity": "passed"
+  }
+]

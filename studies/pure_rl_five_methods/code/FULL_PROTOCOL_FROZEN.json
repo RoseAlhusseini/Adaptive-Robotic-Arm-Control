@@ -1,0 +1,171 @@
+{
+  "protocol_version": "1.0",
+  "study": "five_methods_comparison_full",
+  "role": "pure_rl",
+  "methods": [
+    "PPO",
+    "SAC",
+    "A2C",
+    "DDPG",
+    "TD3"
+  ],
+  "tasks": [
+    "push",
+    "pick_and_place",
+    "switch"
+  ],
+  "reference": "phase-waypoint IK/PID, residual disabled, recovery disabled, disturbance_std=0",
+  "training": {
+    "runs": 45,
+    "training_seeds": [
+      11,
+      22,
+      33
+    ],
+    "environment_interactions_per_run": 300000,
+    "interactions_per_method_task": 900000,
+    "total_environment_interactions": 13500000,
+    "parallel_environments": 4,
+    "recovery_checkpoints": "every 24000 interactions at the complete rollout boundary. Checkpoints retain VecNormalize and PPO/A2C rollout buffers or off-policy replay buffers; the pending gradient update is applied once after loading. The final partial segment remains aligned to exactly 300000 interactions.",
+    "maximum_episode_steps": 600,
+    "tuning_trials_per_method_task": 0,
+    "settings": {
+      "common": {
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "policy": "MlpPolicy",
+        "mlp": [
+          256,
+          256
+        ],
+        "observation_normalization": "VecNormalize norm_obs=true clip_obs=10",
+        "reward_normalization": false
+      },
+      "PPO": {
+        "n_steps_per_env": 1000,
+        "batch_size": 250,
+        "epochs": 10,
+        "gae_lambda": 0.95,
+        "clip_range": 0.2,
+        "entropy_coefficient": 0.0
+      },
+      "SAC": {
+        "buffer_size": 400000,
+        "learning_starts": 10000,
+        "batch_size": 256,
+        "train_frequency": 1,
+        "train_frequency_unit": "vector step across 4 environments",
+        "gradient_steps": 1,
+        "tau": 0.005
+      },
+      "A2C": {
+        "n_steps_per_env": 5,
+        "gae_lambda": 0.95,
+        "entropy_coefficient": 0.01
+      },
+      "DDPG": {
+        "buffer_size": 400000,
+        "learning_starts": 10000,
+        "batch_size": 256,
+        "train_frequency": 1,
+        "train_frequency_unit": "vector step across 4 environments",
+        "gradient_steps": 1,
+        "tau": 0.005,
+        "normal_action_noise_sigma": 0.1
+      },
+      "TD3": {
+        "buffer_size": 400000,
+        "learning_starts": 10000,
+        "batch_size": 256,
+        "train_frequency": 1,
+        "train_frequency_unit": "vector step across 4 environments",
+        "gradient_steps": 1,
+        "tau": 0.005,
+        "policy_delay": 2,
+        "normal_action_noise_sigma": 0.1
+      }
+    }
+  },
+  "environment": {
+    "implementation": "local task_envs.py and pickplace_env.py using MuJoCo; no domain randomization; curriculum_level=2 and action_mode=joint for all three tasks",
+    "observations": "29 float32 values for native task observations; VecNormalize observations only using statistics learned during training and frozen during evaluation",
+    "actions": "7 normalized joint-delta controls in [-1,1], mapped by Gymnasium RescaleAction to task joint action bounds; no residual controller",
+    "horizon": 600,
+    "success": {
+      "push": "native task success when projected object displacement along start-to-target XY direction exceeds 0.020 m",
+      "pick_and_place": "native PickPlaceEnv is_success, per pickplace_env.py; successful cube placement within the configured target region",
+      "switch": "native success requires button depression >0.008 m, robot contact on button, XY end-effector distance <0.035 m, and end-effector height < button target height +0.020 m"
+    },
+    "rewards": {
+      "push": "-task_dist - 0.15*reach_dist + 3.0*projected_push_progress + 50 on success",
+      "pick_and_place": "Stage 0 reach shaping; stage 1 -5*max(0, 0.10-cube_z); stage 2 -1.5*cube_box_XY_distance; settled stage 3 shaping 0. Plus one-shot reach/left-contact/right-contact/bilateral-grasp/grasp/lift/success bonuses of 1/1/3/3/5/10/100, drop penalty 10 outside the box, ungrasped-push penalty 2, and 0.01 squared normalized-action penalty. Stage-0 shaping components and constants are in the hash-identified pickplace_env.py source.",
+      "switch": "-end_effector_button_3D_distance + 8*button_depression + 50 on success"
+    },
+    "reward_normalization": false,
+    "final_error": {
+      "push": "task_dist: Euclidean object-to-target XY distance at episode end (m)",
+      "pick_and_place": "place_dist: Euclidean cube-to-tray XY distance at episode end (m)",
+      "switch": "reach_dist: Euclidean end-effector-to-button 3D distance at episode end (m)"
+    },
+    "failure_penalized_steps": "steps to success if successful, otherwise fixed horizon 600"
+  },
+  "checkpoint_selection": {
+    "candidates_environment_steps": [
+      100000,
+      200000,
+      300000
+    ],
+    "candidate_save_boundary": "The 100000 and 200000 nominal candidates are serialized on the first 4-environment vector step after their update boundary (100004 and 200004 reported SB3 timesteps) so PPO and off-policy methods are checkpointed after the update at that boundary; terminal checkpoint is exactly 300000 interactions.",
+    "validation_seeds": [
+      50000,
+      50019
+    ],
+    "validation_seeds_interpretation": "integer range inclusive 50000-50019, shared for every checkpoint/method/task",
+    "episode_count": 2700,
+    "rule": "maximize validation successes, then minimize mean failure-penalized steps, then minimize mean final task error, then choose earlier checkpoint",
+    "validation_not_final": true
+  },
+  "final_evaluation": {
+    "seeds": [
+      90000,
+      90099
+    ],
+    "seeds_interpretation": "integer range inclusive 90000-90099, shared across all selected policies and IK/PID",
+    "pure_rl_episodes": 4500,
+    "ik_pid_reference_episodes": 300,
+    "final_seeds_disjoint_from_validation_and_training": true,
+    "policy_deterministic": true
+  },
+  "videos": "Predeclare first 10 final seeds (90000-90009) for each selected policy and baseline; additionally include every final failure seed. Record at 50 fps; report inference latency separately from physics and rendering/video cost.",
+  "analysis": {
+    "success_intervals": "Wilson 95% per selected checkpoint (conditional on that checkpoint); hierarchical bootstrap resamples training-seed clusters and paired evaluation seed indices for study-level means and contrasts",
+    "bootstrap_replicates": 10000,
+    "analysis_rng_seed": 2047,
+    "winner_rule": "candidate with highest mean success is a clear winner only if its paired hierarchical bootstrap success-rate difference versus each other RL method has a Bonferroni-protected 99.5% interval wholly above zero; otherwise report no clear winner",
+    "returns": "task-specific and not pooled across tasks",
+    "all_failures_and_unlearned_runs_retained": true,
+    "episodes_not_treated_as_independent_training_replicates": true
+  },
+  "timing": {
+    "training_wall_clock": "model.learn call; includes embedded validation/callback/checkpoint overhead at nominal 100k and 200k candidates; excludes terminal validation, final evaluation, and video recording",
+    "policy_inference_latency": "model.predict duration only",
+    "evaluation_episode_wall_clock": "physics plus inference and environment stepping, without rendering",
+    "video_wall_clock": "rendering and encoding included and separately recorded"
+  },
+  "planned_counts": {
+    "training_runs": 45,
+    "validation_episodes": 2700,
+    "final_rl_episodes": 4500,
+    "ik_pid_final_episodes": 300
+  },
+  "exclusions": [
+    "No residual five-way comparison in this study",
+    "No changes to V2-V5, or prior Push-final artifacts",
+    "No paid services or external uploads"
+  ],
+  "publication_view": {
+    "source_sha256": "e4668ab73f637e1d356f6d20ab198dc7acc8b4710059c9d5bf6dee385ea9e956",
+    "change": "Non-scientific exclusions wording narrowed to publication scope; scientific settings unchanged.",
+    "identity": "Publication metadata view; not byte-identical to the original frozen experiment protocol."
+  }
+}

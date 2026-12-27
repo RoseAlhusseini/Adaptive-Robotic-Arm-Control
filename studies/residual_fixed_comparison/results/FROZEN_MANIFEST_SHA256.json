@@ -1,0 +1,21 @@
+{
+  "residual_hybrid_comparison_20261204\\RESIDUAL_PROTOCOL_FROZEN.json": "77ffe414445e6dc50db4020fdf506198159da82c8f50806174d9b99953e7bae8",
+  "residual_hybrid_comparison_20261204\\run_comparison.py": "a677272350fed29616cb85b392d332760d2b64c60beb5d5d7b7a5cf48d11c4d1",
+  "residual_hybrid_comparison_20261204\\run_interface_smokes.py": "3c7b21e33375bb5607e734979c26e305f9f1828d9ee2931eb7b208623ebc3947",
+  "residual_hybrid_comparison_20261204\\INTERFACE_SMOKE_RESULTS.json": "32396d55c7317ef2e956794e87bb42f22c25493ef371ae886b7a9c723dc2df09",
+  "residual_hybrid_comparison_20261204\\DEVELOPMENT_BASELINE_NOMINAL.csv": "956b773dc842be36727b436f21a1c2f2ae56786062203618119688a91b23d1f8",
+  "residual_hybrid_comparison_20261204\\analyze_results.py": "05a88a2779c54d19ca291fb605d8ef93653de04f69d603e4abf64635748bee77",
+  "residual_hybrid_comparison_20261204\\plot_comparison.py": "e051dbd84f38cb6403515c0a1b2090673f34b1126b43998b841364fc46d19e2c",
+  "residual_hybrid_comparison_20261204\\evaluate_v5_reference.py": "4f58c086b8b9f7798f24dfe1fd08eaca60f981e9292329eee675c59ff838fa47",
+  "residual_hybrid_comparison_20261204\\run_full_study.ps1": "161abafcd4cb4907d9d28887974892d6edb83a99185a8a1dbb236fa4bce5feda",
+  "residual_hybrid_comparison_20261204\\write_residual_report.py": "c3e372128e6c4908cecf3c8b9461ad15ba87c360a208eba39f54119ed3699afc",
+  "hybrid_residual_rl_v2.py": "fc3bf23514b6e5e1ef9205d706fe1fefb83244a715919142e8925e746c12158f",
+  "task_envs.py": "671414cda55efb30e3ec544225fa2d39322cb70defce0a7fd9ce4d78ff3386f8",
+  "pickplace_env.py": "3edf7a13a972769a514cc3e338dd275e20d7f582748d4d3efa68c34293377116",
+  "pid_pickplace.py": "f0a2c310a547bb47ca40816482614943d6e0cbdcd3869202bcae5a601eeb8a61",
+  "trajectory_data.py": "7031bf76629154ebc43c856f414701e6c25a83b93037e623537cc2355beba10a",
+  "play_task.py": "1e4ec2fb053a548664054cca255caf2821ef60fdaffa8ae4d0b144f8f80c4391",
+  "push.xml": "b6dcc2ec90ebf1d0609a2078e69a87352b88a2bc1178563e5435c06ae7ecf7e9",
+  "switch.xml": "c7bff6db0fdd04a9fa34c1985ec7817fd880937a879dc681577a6bb7a37767ec",
+  "pick_and_place.xml": "2de1a4e529d6328810f2eada57a9a37d535c955d423b3b093744f0b5d40a3c27"
+}

@@ -1,0 +1,16 @@
+task,comparison,paired_shifted_episodes,success_delta_pp,steps_delta_v5_minus_comparator
+pick_and_place,v5_vs_phase,12,0.0,-14.0
+pick_and_place,v5_vs_error,12,16.666666666666664,-90.58333333333333
+pick_and_place,v5_vs_v3b,12,0.0,-83.83333333333333
+pick_and_place,v5_vs_v4,12,8.333333333333332,-60.333333333333336
+pick_and_place,v5_vs_pid,12,16.666666666666664,-69.0
+push,v5_vs_phase,12,0.0,23.583333333333332
+push,v5_vs_error,12,0.0,52.583333333333336
+push,v5_vs_v3b,12,0.0,-54.583333333333336
+push,v5_vs_v4,12,0.0,-72.5
+push,v5_vs_pid,12,0.0,-125.33333333333333
+switch,v5_vs_phase,12,0.0,7.75
+switch,v5_vs_error,12,0.0,25.416666666666668
+switch,v5_vs_v3b,12,0.0,-0.3333333333333333
+switch,v5_vs_v4,12,0.0,-2.0
+switch,v5_vs_pid,12,0.0,-2.8333333333333335

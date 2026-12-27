@@ -1,0 +1,2088 @@
+{
+  "a1_label": "STAGE 1 R2 CERTIFIED (academic route A1; LQ-3 campaign not performed)",
+  "blocks": {
+    "P5-main follow-up": {
+      "a1_label": "STAGE 1 R2 CERTIFIED (academic route A1; LQ-3 campaign not performed)",
+      "cells_included": [
+        [
+          "SAC",
+          "pick_and_place",
+          11
+        ]
+      ],
+      "cells_listed": 1,
+      "disturbance": "0.008",
+      "label": "P5 follow-up FU-1, SAC × pick_and_place × 11 only, post-hoc protocol change after a cell-level stop (collect-diagnosis 36 per class instead of 12), disturbance 0.008, descriptive only, follow-up host (not the method's production host), not pooled with or comparable to P5-main",
+      "per_cell": [
+        {
+          "cell": [
+            "SAC",
+            "pick_and_place",
+            11
+          ],
+          "cell_dir": "C-01",
+          "counts": {
+            "b_v5_only_succeeded": 3,
+            "c_v4_only_succeeded": 1,
+            "normal_mean_diff_v5_minus_v4": 0.0,
+            "normal_pairs": 10,
+            "normal_sum_v5_minus_v4": 0,
+            "shift_pairs": 40,
+            "v4_success_normal": 10,
+            "v4_success_rate_under_shift": 0.85,
+            "v4_success_under_shift": 34,
+            "v5_success_normal": 10,
+            "v5_success_rate_under_shift": 0.9,
+            "v5_success_under_shift": 36
+          },
+          "host": "a1-p5-fu-sac",
+          "secondary_v5": {
+            "detecting_source": {
+              "detected_after_injection": {
+                "episodes": 38,
+                "first_detector": {
+                  "arm_detection_step": 20,
+                  "payload_detection_step": 10,
+                  "pick_friction_detection_step": 8
+                },
+                "model_detection_source": {},
+                "simultaneous_first": 0,
+                "source": {
+                  "physical": 38
+                }
+              }
+            },
+            "detection": {
+              "censored_undetected": 2,
+              "delay_steps_mean": 15.447368421052632,
+              "delay_steps_median": 3.0,
+              "detected": 38,
+              "detection_rate": 0.95,
+              "detection_rate_wilson95": [
+                0.8349612263085903,
+                0.9861793326138516
+              ],
+              "false_alarm_before_injection": 0,
+              "false_alarm_before_injection_rate": 0.0,
+              "false_alarm_normal": 0,
+              "false_alarm_normal_rate": 0.0,
+              "false_alarm_normal_wilson95": [
+                0.0,
+                0.2775327998628892
+              ],
+              "injected": 40,
+              "normal": 10,
+              "not_injected": 0
+            },
+            "diagnosis": {
+              "accuracy": 0.96,
+              "accuracy_wilson95": [
+                0.8653990931249297,
+                0.9889611156723802
+              ],
+              "columns": [
+                "none",
+                "mass",
+                "friction",
+                "actuator",
+                "combined",
+                "other"
+              ],
+              "confusion": {
+                "actuator": [
+                  0,
+                  0,
+                  0,
+                  10,
+                  0,
+                  0
+                ],
+                "combined": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  10,
+                  0
+                ],
+                "friction": [
+                  2,
+                  0,
+                  8,
+                  0,
+                  0,
+                  0
+                ],
+                "mass": [
+                  0,
+                  10,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "normal": [
+                  10,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "eligible": 50,
+              "macro_f1": 0.9595959595959596,
+              "macro_f1_note": null,
+              "per_class": {
+                "actuator": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "combined": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "friction": {
+                  "f1": 0.888888888888889,
+                  "precision": 1.0,
+                  "predicted": 8,
+                  "recall": 0.8,
+                  "recall_wilson95": [
+                    0.49016247153664183,
+                    0.9433178485456247
+                  ],
+                  "support": 10,
+                  "tp": 8
+                },
+                "mass": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "normal": {
+                  "f1": 0.9090909090909091,
+                  "precision": 0.8333333333333334,
+                  "predicted": 12,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                }
+              },
+              "unit": "episode"
+            }
+          }
+        }
+      ],
+      "per_method": [
+        {
+          "cells_included": [
+            [
+              "SAC",
+              "pick_and_place",
+              11
+            ]
+          ],
+          "cells_listed": [
+            [
+              "SAC",
+              "pick_and_place",
+              11
+            ]
+          ],
+          "counts": {
+            "b_v5_only_succeeded": 3,
+            "c_v4_only_succeeded": 1,
+            "shift_pairs": 40,
+            "v4_success_rate_under_shift": 0.85,
+            "v4_success_under_shift": 34,
+            "v5_success_rate_under_shift": 0.9,
+            "v5_success_under_shift": 36
+          },
+          "method": "SAC",
+          "secondary_v5": {
+            "detecting_source": {
+              "detected_after_injection": {
+                "episodes": 38,
+                "first_detector": {
+                  "arm_detection_step": 20,
+                  "payload_detection_step": 10,
+                  "pick_friction_detection_step": 8
+                },
+                "model_detection_source": {},
+                "simultaneous_first": 0,
+                "source": {
+                  "physical": 38
+                }
+              }
+            },
+            "detection": {
+              "censored_undetected": 2,
+              "delay_steps_mean": 15.447368421052632,
+              "delay_steps_median": 3.0,
+              "detected": 38,
+              "detection_rate": 0.95,
+              "detection_rate_wilson95": [
+                0.8349612263085903,
+                0.9861793326138516
+              ],
+              "false_alarm_before_injection": 0,
+              "false_alarm_before_injection_rate": 0.0,
+              "false_alarm_normal": 0,
+              "false_alarm_normal_rate": 0.0,
+              "false_alarm_normal_wilson95": [
+                0.0,
+                0.2775327998628892
+              ],
+              "injected": 40,
+              "normal": 10,
+              "not_injected": 0
+            },
+            "diagnosis": {
+              "accuracy": 0.96,
+              "accuracy_wilson95": [
+                0.8653990931249297,
+                0.9889611156723802
+              ],
+              "columns": [
+                "none",
+                "mass",
+                "friction",
+                "actuator",
+                "combined",
+                "other"
+              ],
+              "confusion": {
+                "actuator": [
+                  0,
+                  0,
+                  0,
+                  10,
+                  0,
+                  0
+                ],
+                "combined": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  10,
+                  0
+                ],
+                "friction": [
+                  2,
+                  0,
+                  8,
+                  0,
+                  0,
+                  0
+                ],
+                "mass": [
+                  0,
+                  10,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "normal": [
+                  10,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "eligible": 50,
+              "macro_f1": 0.9595959595959596,
+              "macro_f1_note": null,
+              "per_class": {
+                "actuator": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "combined": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "friction": {
+                  "f1": 0.888888888888889,
+                  "precision": 1.0,
+                  "predicted": 8,
+                  "recall": 0.8,
+                  "recall_wilson95": [
+                    0.49016247153664183,
+                    0.9433178485456247
+                  ],
+                  "support": 10,
+                  "tp": 8
+                },
+                "mass": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "normal": {
+                  "f1": 0.9090909090909091,
+                  "precision": 0.8333333333333334,
+                  "predicted": 12,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                }
+              },
+              "unit": "episode"
+            }
+          }
+        }
+      ],
+      "tasks": [
+        "pick_and_place"
+      ]
+    },
+    "P5-push follow-up": {
+      "a1_label": "STAGE 1 R2 CERTIFIED (academic route A1; LQ-3 campaign not performed)",
+      "cells_included": [
+        [
+          "A2C",
+          "push",
+          22
+        ],
+        [
+          "A2C",
+          "push",
+          33
+        ],
+        [
+          "TD3",
+          "push",
+          33
+        ],
+        [
+          "DDPG",
+          "push",
+          22
+        ]
+      ],
+      "cells_listed": 4,
+      "disturbance": "0.0 (all modes)",
+      "label": "P5 follow-up FU-1, push, post-hoc protocol change after cell-level stops (calibrate 150 instead of 30), disturbance 0.0 (all modes), descriptive only, follow-up hosts (not the methods' production hosts), not pooled with or comparable to P5-push",
+      "per_cell": [
+        {
+          "cell": [
+            "A2C",
+            "push",
+            22
+          ],
+          "cell_dir": "C-01",
+          "counts": {
+            "b_v5_only_succeeded": 0,
+            "c_v4_only_succeeded": 1,
+            "normal_mean_diff_v5_minus_v4": 0.0,
+            "normal_pairs": 10,
+            "normal_sum_v5_minus_v4": 0,
+            "shift_pairs": 40,
+            "v4_success_normal": 10,
+            "v4_success_rate_under_shift": 1.0,
+            "v4_success_under_shift": 40,
+            "v5_success_normal": 10,
+            "v5_success_rate_under_shift": 0.975,
+            "v5_success_under_shift": 39
+          },
+          "host": "a1-p5-fu-a2c",
+          "secondary_v5": {
+            "detecting_source": {
+              "detected_after_injection": {
+                "episodes": 40,
+                "first_detector": {
+                  "arm_detection_step": 20,
+                  "push_friction_detection_step": 10,
+                  "push_mass_detection_step": 10
+                },
+                "model_detection_source": {},
+                "simultaneous_first": 0,
+                "source": {
+                  "physical": 40
+                }
+              }
+            },
+            "detection": {
+              "censored_undetected": 0,
+              "delay_steps_mean": 58.025,
+              "delay_steps_median": 4.0,
+              "detected": 40,
+              "detection_rate": 1.0,
+              "detection_rate_wilson95": [
+                0.9123783988027135,
+                1.0
+              ],
+              "false_alarm_before_injection": 0,
+              "false_alarm_before_injection_rate": 0.0,
+              "false_alarm_normal": 0,
+              "false_alarm_normal_rate": 0.0,
+              "false_alarm_normal_wilson95": [
+                0.0,
+                0.2775327998628892
+              ],
+              "injected": 40,
+              "normal": 10,
+              "not_injected": 0
+            },
+            "diagnosis": {
+              "accuracy": 1.0,
+              "accuracy_wilson95": [
+                0.9286524008666414,
+                1.0
+              ],
+              "columns": [
+                "none",
+                "mass",
+                "friction",
+                "actuator",
+                "combined",
+                "other"
+              ],
+              "confusion": {
+                "actuator": [
+                  0,
+                  0,
+                  0,
+                  10,
+                  0,
+                  0
+                ],
+                "combined": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  10,
+                  0
+                ],
+                "friction": [
+                  0,
+                  0,
+                  10,
+                  0,
+                  0,
+                  0
+                ],
+                "mass": [
+                  0,
+                  10,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "normal": [
+                  10,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "eligible": 50,
+              "macro_f1": 1.0,
+              "macro_f1_note": null,
+              "per_class": {
+                "actuator": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "combined": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "friction": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "mass": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "normal": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                }
+              },
+              "unit": "episode"
+            }
+          }
+        },
+        {
+          "cell": [
+            "A2C",
+            "push",
+            33
+          ],
+          "cell_dir": "C-02",
+          "counts": {
+            "b_v5_only_succeeded": 0,
+            "c_v4_only_succeeded": 5,
+            "normal_mean_diff_v5_minus_v4": 0.0,
+            "normal_pairs": 10,
+            "normal_sum_v5_minus_v4": 0,
+            "shift_pairs": 40,
+            "v4_success_normal": 10,
+            "v4_success_rate_under_shift": 1.0,
+            "v4_success_under_shift": 40,
+            "v5_success_normal": 10,
+            "v5_success_rate_under_shift": 0.875,
+            "v5_success_under_shift": 35
+          },
+          "host": "a1-p5-fu-a2c",
+          "secondary_v5": {
+            "detecting_source": {
+              "detected_after_injection": {
+                "episodes": 39,
+                "first_detector": {
+                  "arm_detection_step": 20,
+                  "push_friction_detection_step": 9,
+                  "push_mass_detection_step": 10
+                },
+                "model_detection_source": {},
+                "simultaneous_first": 0,
+                "source": {
+                  "physical": 39
+                }
+              }
+            },
+            "detection": {
+              "censored_undetected": 1,
+              "delay_steps_mean": 54.48717948717949,
+              "delay_steps_median": 3,
+              "detected": 39,
+              "detection_rate": 0.975,
+              "detection_rate_wilson95": [
+                0.8711863103652591,
+                0.9955731684973186
+              ],
+              "false_alarm_before_injection": 0,
+              "false_alarm_before_injection_rate": 0.0,
+              "false_alarm_normal": 0,
+              "false_alarm_normal_rate": 0.0,
+              "false_alarm_normal_wilson95": [
+                0.0,
+                0.2775327998628892
+              ],
+              "injected": 40,
+              "normal": 10,
+              "not_injected": 0
+            },
+            "diagnosis": {
+              "accuracy": 0.98,
+              "accuracy_wilson95": [
+                0.8950455641036219,
+                0.9964607407283539
+              ],
+              "columns": [
+                "none",
+                "mass",
+                "friction",
+                "actuator",
+                "combined",
+                "other"
+              ],
+              "confusion": {
+                "actuator": [
+                  0,
+                  0,
+                  0,
+                  10,
+                  0,
+                  0
+                ],
+                "combined": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  10,
+                  0
+                ],
+                "friction": [
+                  1,
+                  0,
+                  9,
+                  0,
+                  0,
+                  0
+                ],
+                "mass": [
+                  0,
+                  10,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "normal": [
+                  10,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "eligible": 50,
+              "macro_f1": 0.9799498746867169,
+              "macro_f1_note": null,
+              "per_class": {
+                "actuator": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "combined": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "friction": {
+                  "f1": 0.9473684210526316,
+                  "precision": 1.0,
+                  "predicted": 9,
+                  "recall": 0.9,
+                  "recall_wilson95": [
+                    0.5958499732047615,
+                    0.9821237869049271
+                  ],
+                  "support": 10,
+                  "tp": 9
+                },
+                "mass": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "normal": {
+                  "f1": 0.9523809523809523,
+                  "precision": 0.9090909090909091,
+                  "predicted": 11,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                }
+              },
+              "unit": "episode"
+            }
+          }
+        },
+        {
+          "cell": [
+            "TD3",
+            "push",
+            33
+          ],
+          "cell_dir": "C-01",
+          "counts": {
+            "b_v5_only_succeeded": 0,
+            "c_v4_only_succeeded": 0,
+            "normal_mean_diff_v5_minus_v4": 0.0,
+            "normal_pairs": 10,
+            "normal_sum_v5_minus_v4": 0,
+            "shift_pairs": 40,
+            "v4_success_normal": 10,
+            "v4_success_rate_under_shift": 1.0,
+            "v4_success_under_shift": 40,
+            "v5_success_normal": 10,
+            "v5_success_rate_under_shift": 1.0,
+            "v5_success_under_shift": 40
+          },
+          "host": "a1-p5-fu-td3",
+          "secondary_v5": {
+            "detecting_source": {
+              "detected_after_injection": {
+                "episodes": 38,
+                "first_detector": {
+                  "arm_detection_step": 20,
+                  "push_friction_detection_step": 8,
+                  "push_mass_detection_step": 10
+                },
+                "model_detection_source": {},
+                "simultaneous_first": 0,
+                "source": {
+                  "physical": 38
+                }
+              }
+            },
+            "detection": {
+              "censored_undetected": 2,
+              "delay_steps_mean": 41.21052631578947,
+              "delay_steps_median": 3.0,
+              "detected": 38,
+              "detection_rate": 0.95,
+              "detection_rate_wilson95": [
+                0.8349612263085903,
+                0.9861793326138516
+              ],
+              "false_alarm_before_injection": 0,
+              "false_alarm_before_injection_rate": 0.0,
+              "false_alarm_normal": 0,
+              "false_alarm_normal_rate": 0.0,
+              "false_alarm_normal_wilson95": [
+                0.0,
+                0.2775327998628892
+              ],
+              "injected": 40,
+              "normal": 10,
+              "not_injected": 0
+            },
+            "diagnosis": {
+              "accuracy": 0.96,
+              "accuracy_wilson95": [
+                0.8653990931249297,
+                0.9889611156723802
+              ],
+              "columns": [
+                "none",
+                "mass",
+                "friction",
+                "actuator",
+                "combined",
+                "other"
+              ],
+              "confusion": {
+                "actuator": [
+                  0,
+                  0,
+                  0,
+                  10,
+                  0,
+                  0
+                ],
+                "combined": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  10,
+                  0
+                ],
+                "friction": [
+                  2,
+                  0,
+                  8,
+                  0,
+                  0,
+                  0
+                ],
+                "mass": [
+                  0,
+                  10,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "normal": [
+                  10,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "eligible": 50,
+              "macro_f1": 0.9595959595959596,
+              "macro_f1_note": null,
+              "per_class": {
+                "actuator": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "combined": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "friction": {
+                  "f1": 0.888888888888889,
+                  "precision": 1.0,
+                  "predicted": 8,
+                  "recall": 0.8,
+                  "recall_wilson95": [
+                    0.49016247153664183,
+                    0.9433178485456247
+                  ],
+                  "support": 10,
+                  "tp": 8
+                },
+                "mass": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "normal": {
+                  "f1": 0.9090909090909091,
+                  "precision": 0.8333333333333334,
+                  "predicted": 12,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                }
+              },
+              "unit": "episode"
+            }
+          }
+        },
+        {
+          "cell": [
+            "DDPG",
+            "push",
+            22
+          ],
+          "cell_dir": "C-01",
+          "counts": {
+            "b_v5_only_succeeded": 0,
+            "c_v4_only_succeeded": 0,
+            "normal_mean_diff_v5_minus_v4": 0.0,
+            "normal_pairs": 10,
+            "normal_sum_v5_minus_v4": 0,
+            "shift_pairs": 40,
+            "v4_success_normal": 10,
+            "v4_success_rate_under_shift": 1.0,
+            "v4_success_under_shift": 40,
+            "v5_success_normal": 10,
+            "v5_success_rate_under_shift": 1.0,
+            "v5_success_under_shift": 40
+          },
+          "host": "a1-p5-fu-ddpg",
+          "secondary_v5": {
+            "detecting_source": {
+              "detected_after_injection": {
+                "episodes": 38,
+                "first_detector": {
+                  "arm_detection_step": 20,
+                  "push_friction_detection_step": 8,
+                  "push_mass_detection_step": 10
+                },
+                "model_detection_source": {},
+                "simultaneous_first": 0,
+                "source": {
+                  "physical": 38
+                }
+              }
+            },
+            "detection": {
+              "censored_undetected": 2,
+              "delay_steps_mean": 33.78947368421053,
+              "delay_steps_median": 3.0,
+              "detected": 38,
+              "detection_rate": 0.95,
+              "detection_rate_wilson95": [
+                0.8349612263085903,
+                0.9861793326138516
+              ],
+              "false_alarm_before_injection": 0,
+              "false_alarm_before_injection_rate": 0.0,
+              "false_alarm_normal": 0,
+              "false_alarm_normal_rate": 0.0,
+              "false_alarm_normal_wilson95": [
+                0.0,
+                0.2775327998628892
+              ],
+              "injected": 40,
+              "normal": 10,
+              "not_injected": 0
+            },
+            "diagnosis": {
+              "accuracy": 0.96,
+              "accuracy_wilson95": [
+                0.8653990931249297,
+                0.9889611156723802
+              ],
+              "columns": [
+                "none",
+                "mass",
+                "friction",
+                "actuator",
+                "combined",
+                "other"
+              ],
+              "confusion": {
+                "actuator": [
+                  0,
+                  0,
+                  0,
+                  10,
+                  0,
+                  0
+                ],
+                "combined": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  10,
+                  0
+                ],
+                "friction": [
+                  2,
+                  0,
+                  8,
+                  0,
+                  0,
+                  0
+                ],
+                "mass": [
+                  0,
+                  10,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "normal": [
+                  10,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "eligible": 50,
+              "macro_f1": 0.9595959595959596,
+              "macro_f1_note": null,
+              "per_class": {
+                "actuator": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "combined": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "friction": {
+                  "f1": 0.888888888888889,
+                  "precision": 1.0,
+                  "predicted": 8,
+                  "recall": 0.8,
+                  "recall_wilson95": [
+                    0.49016247153664183,
+                    0.9433178485456247
+                  ],
+                  "support": 10,
+                  "tp": 8
+                },
+                "mass": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "normal": {
+                  "f1": 0.9090909090909091,
+                  "precision": 0.8333333333333334,
+                  "predicted": 12,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                }
+              },
+              "unit": "episode"
+            }
+          }
+        }
+      ],
+      "per_method": [
+        {
+          "cells_included": [
+            [
+              "A2C",
+              "push",
+              22
+            ],
+            [
+              "A2C",
+              "push",
+              33
+            ]
+          ],
+          "cells_listed": [
+            [
+              "A2C",
+              "push",
+              22
+            ],
+            [
+              "A2C",
+              "push",
+              33
+            ]
+          ],
+          "counts": {
+            "b_v5_only_succeeded": 0,
+            "c_v4_only_succeeded": 6,
+            "shift_pairs": 80,
+            "v4_success_rate_under_shift": 1.0,
+            "v4_success_under_shift": 80,
+            "v5_success_rate_under_shift": 0.925,
+            "v5_success_under_shift": 74
+          },
+          "method": "A2C",
+          "secondary_v5": {
+            "detecting_source": {
+              "detected_after_injection": {
+                "episodes": 79,
+                "first_detector": {
+                  "arm_detection_step": 40,
+                  "push_friction_detection_step": 19,
+                  "push_mass_detection_step": 20
+                },
+                "model_detection_source": {},
+                "simultaneous_first": 0,
+                "source": {
+                  "physical": 79
+                }
+              }
+            },
+            "detection": {
+              "censored_undetected": 1,
+              "delay_steps_mean": 56.278481012658226,
+              "delay_steps_median": 3,
+              "detected": 79,
+              "detection_rate": 0.9875,
+              "detection_rate_wilson95": [
+                0.9325372992233133,
+                0.9977900244795476
+              ],
+              "false_alarm_before_injection": 0,
+              "false_alarm_before_injection_rate": 0.0,
+              "false_alarm_normal": 0,
+              "false_alarm_normal_rate": 0.0,
+              "false_alarm_normal_wilson95": [
+                0.0,
+                0.16112515805281938
+              ],
+              "injected": 80,
+              "normal": 20,
+              "not_injected": 0
+            },
+            "diagnosis": {
+              "accuracy": 0.99,
+              "accuracy_wilson95": [
+                0.9455138038212946,
+                0.9982325679358593
+              ],
+              "columns": [
+                "none",
+                "mass",
+                "friction",
+                "actuator",
+                "combined",
+                "other"
+              ],
+              "confusion": {
+                "actuator": [
+                  0,
+                  0,
+                  0,
+                  20,
+                  0,
+                  0
+                ],
+                "combined": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  20,
+                  0
+                ],
+                "friction": [
+                  1,
+                  0,
+                  19,
+                  0,
+                  0,
+                  0
+                ],
+                "mass": [
+                  0,
+                  20,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "normal": [
+                  20,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "eligible": 100,
+              "macro_f1": 0.9899937460913071,
+              "macro_f1_note": null,
+              "per_class": {
+                "actuator": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 20,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.8388748419471806,
+                    1.0
+                  ],
+                  "support": 20,
+                  "tp": 20
+                },
+                "combined": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 20,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.8388748419471806,
+                    1.0
+                  ],
+                  "support": 20,
+                  "tp": 20
+                },
+                "friction": {
+                  "f1": 0.9743589743589743,
+                  "precision": 1.0,
+                  "predicted": 19,
+                  "recall": 0.95,
+                  "recall_wilson95": [
+                    0.763868806553258,
+                    0.9911185511992047
+                  ],
+                  "support": 20,
+                  "tp": 19
+                },
+                "mass": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 20,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.8388748419471806,
+                    1.0
+                  ],
+                  "support": 20,
+                  "tp": 20
+                },
+                "normal": {
+                  "f1": 0.975609756097561,
+                  "precision": 0.9523809523809523,
+                  "predicted": 21,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.8388748419471806,
+                    1.0
+                  ],
+                  "support": 20,
+                  "tp": 20
+                }
+              },
+              "unit": "episode"
+            }
+          }
+        },
+        {
+          "cells_included": [
+            [
+              "TD3",
+              "push",
+              33
+            ]
+          ],
+          "cells_listed": [
+            [
+              "TD3",
+              "push",
+              33
+            ]
+          ],
+          "counts": {
+            "b_v5_only_succeeded": 0,
+            "c_v4_only_succeeded": 0,
+            "shift_pairs": 40,
+            "v4_success_rate_under_shift": 1.0,
+            "v4_success_under_shift": 40,
+            "v5_success_rate_under_shift": 1.0,
+            "v5_success_under_shift": 40
+          },
+          "method": "TD3",
+          "secondary_v5": {
+            "detecting_source": {
+              "detected_after_injection": {
+                "episodes": 38,
+                "first_detector": {
+                  "arm_detection_step": 20,
+                  "push_friction_detection_step": 8,
+                  "push_mass_detection_step": 10
+                },
+                "model_detection_source": {},
+                "simultaneous_first": 0,
+                "source": {
+                  "physical": 38
+                }
+              }
+            },
+            "detection": {
+              "censored_undetected": 2,
+              "delay_steps_mean": 41.21052631578947,
+              "delay_steps_median": 3.0,
+              "detected": 38,
+              "detection_rate": 0.95,
+              "detection_rate_wilson95": [
+                0.8349612263085903,
+                0.9861793326138516
+              ],
+              "false_alarm_before_injection": 0,
+              "false_alarm_before_injection_rate": 0.0,
+              "false_alarm_normal": 0,
+              "false_alarm_normal_rate": 0.0,
+              "false_alarm_normal_wilson95": [
+                0.0,
+                0.2775327998628892
+              ],
+              "injected": 40,
+              "normal": 10,
+              "not_injected": 0
+            },
+            "diagnosis": {
+              "accuracy": 0.96,
+              "accuracy_wilson95": [
+                0.8653990931249297,
+                0.9889611156723802
+              ],
+              "columns": [
+                "none",
+                "mass",
+                "friction",
+                "actuator",
+                "combined",
+                "other"
+              ],
+              "confusion": {
+                "actuator": [
+                  0,
+                  0,
+                  0,
+                  10,
+                  0,
+                  0
+                ],
+                "combined": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  10,
+                  0
+                ],
+                "friction": [
+                  2,
+                  0,
+                  8,
+                  0,
+                  0,
+                  0
+                ],
+                "mass": [
+                  0,
+                  10,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "normal": [
+                  10,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "eligible": 50,
+              "macro_f1": 0.9595959595959596,
+              "macro_f1_note": null,
+              "per_class": {
+                "actuator": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "combined": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "friction": {
+                  "f1": 0.888888888888889,
+                  "precision": 1.0,
+                  "predicted": 8,
+                  "recall": 0.8,
+                  "recall_wilson95": [
+                    0.49016247153664183,
+                    0.9433178485456247
+                  ],
+                  "support": 10,
+                  "tp": 8
+                },
+                "mass": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "normal": {
+                  "f1": 0.9090909090909091,
+                  "precision": 0.8333333333333334,
+                  "predicted": 12,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                }
+              },
+              "unit": "episode"
+            }
+          }
+        },
+        {
+          "cells_included": [
+            [
+              "DDPG",
+              "push",
+              22
+            ]
+          ],
+          "cells_listed": [
+            [
+              "DDPG",
+              "push",
+              22
+            ]
+          ],
+          "counts": {
+            "b_v5_only_succeeded": 0,
+            "c_v4_only_succeeded": 0,
+            "shift_pairs": 40,
+            "v4_success_rate_under_shift": 1.0,
+            "v4_success_under_shift": 40,
+            "v5_success_rate_under_shift": 1.0,
+            "v5_success_under_shift": 40
+          },
+          "method": "DDPG",
+          "secondary_v5": {
+            "detecting_source": {
+              "detected_after_injection": {
+                "episodes": 38,
+                "first_detector": {
+                  "arm_detection_step": 20,
+                  "push_friction_detection_step": 8,
+                  "push_mass_detection_step": 10
+                },
+                "model_detection_source": {},
+                "simultaneous_first": 0,
+                "source": {
+                  "physical": 38
+                }
+              }
+            },
+            "detection": {
+              "censored_undetected": 2,
+              "delay_steps_mean": 33.78947368421053,
+              "delay_steps_median": 3.0,
+              "detected": 38,
+              "detection_rate": 0.95,
+              "detection_rate_wilson95": [
+                0.8349612263085903,
+                0.9861793326138516
+              ],
+              "false_alarm_before_injection": 0,
+              "false_alarm_before_injection_rate": 0.0,
+              "false_alarm_normal": 0,
+              "false_alarm_normal_rate": 0.0,
+              "false_alarm_normal_wilson95": [
+                0.0,
+                0.2775327998628892
+              ],
+              "injected": 40,
+              "normal": 10,
+              "not_injected": 0
+            },
+            "diagnosis": {
+              "accuracy": 0.96,
+              "accuracy_wilson95": [
+                0.8653990931249297,
+                0.9889611156723802
+              ],
+              "columns": [
+                "none",
+                "mass",
+                "friction",
+                "actuator",
+                "combined",
+                "other"
+              ],
+              "confusion": {
+                "actuator": [
+                  0,
+                  0,
+                  0,
+                  10,
+                  0,
+                  0
+                ],
+                "combined": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  10,
+                  0
+                ],
+                "friction": [
+                  2,
+                  0,
+                  8,
+                  0,
+                  0,
+                  0
+                ],
+                "mass": [
+                  0,
+                  10,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "normal": [
+                  10,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "eligible": 50,
+              "macro_f1": 0.9595959595959596,
+              "macro_f1_note": null,
+              "per_class": {
+                "actuator": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "combined": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "friction": {
+                  "f1": 0.888888888888889,
+                  "precision": 1.0,
+                  "predicted": 8,
+                  "recall": 0.8,
+                  "recall_wilson95": [
+                    0.49016247153664183,
+                    0.9433178485456247
+                  ],
+                  "support": 10,
+                  "tp": 8
+                },
+                "mass": {
+                  "f1": 1.0,
+                  "precision": 1.0,
+                  "predicted": 10,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                },
+                "normal": {
+                  "f1": 0.9090909090909091,
+                  "precision": 0.8333333333333334,
+                  "predicted": 12,
+                  "recall": 1.0,
+                  "recall_wilson95": [
+                    0.7224672001371107,
+                    0.9999999999999999
+                  ],
+                  "support": 10,
+                  "tp": 10
+                }
+              },
+              "unit": "episode"
+            }
+          }
+        }
+      ],
+      "tasks": [
+        "push"
+      ]
+    }
+  },
+  "cells": [
+    {
+      "block": "P5-push follow-up",
+      "cell": [
+        "A2C",
+        "push",
+        22
+      ],
+      "cell_dir": "C-01",
+      "contributes_rows": true,
+      "exit_code": 0,
+      "fu_note": null,
+      "fu_status": "INCLUDED",
+      "host": "a1-p5-fu-a2c",
+      "reason": null,
+      "scope": "OK",
+      "status": "COMPLETE",
+      "tier_a": "TIER_A_PASS",
+      "tier_a_reason": "every Tier A part identical",
+      "tier_b": {
+        "followup_has_diagnosis_dataset": true,
+        "result": "not available (original stopped before collect-diagnosis)"
+      }
+    },
+    {
+      "block": "P5-push follow-up",
+      "cell": [
+        "A2C",
+        "push",
+        33
+      ],
+      "cell_dir": "C-02",
+      "contributes_rows": true,
+      "exit_code": 0,
+      "fu_note": null,
+      "fu_status": "INCLUDED",
+      "host": "a1-p5-fu-a2c",
+      "reason": null,
+      "scope": "OK",
+      "status": "COMPLETE",
+      "tier_a": "TIER_A_PASS",
+      "tier_a_reason": "every Tier A part identical",
+      "tier_b": {
+        "followup_has_diagnosis_dataset": true,
+        "result": "not available (original stopped before collect-diagnosis)"
+      }
+    },
+    {
+      "block": "P5-push follow-up",
+      "cell": [
+        "TD3",
+        "push",
+        33
+      ],
+      "cell_dir": "C-01",
+      "contributes_rows": true,
+      "exit_code": 0,
+      "fu_note": null,
+      "fu_status": "INCLUDED",
+      "host": "a1-p5-fu-td3",
+      "reason": null,
+      "scope": "OK",
+      "status": "COMPLETE",
+      "tier_a": "TIER_A_PASS",
+      "tier_a_reason": "every Tier A part identical",
+      "tier_b": {
+        "followup_has_diagnosis_dataset": true,
+        "result": "not available (original stopped before collect-diagnosis)"
+      }
+    },
+    {
+      "block": "P5-push follow-up",
+      "cell": [
+        "DDPG",
+        "push",
+        22
+      ],
+      "cell_dir": "C-01",
+      "contributes_rows": true,
+      "exit_code": 0,
+      "fu_note": null,
+      "fu_status": "INCLUDED",
+      "host": "a1-p5-fu-ddpg",
+      "reason": null,
+      "scope": "OK",
+      "status": "COMPLETE",
+      "tier_a": "TIER_A_PASS",
+      "tier_a_reason": "every Tier A part identical",
+      "tier_b": {
+        "followup_has_diagnosis_dataset": true,
+        "result": "not available (original stopped before collect-diagnosis)"
+      }
+    },
+    {
+      "block": "P5-main follow-up",
+      "cell": [
+        "SAC",
+        "pick_and_place",
+        11
+      ],
+      "cell_dir": "C-01",
+      "contributes_rows": true,
+      "exit_code": 0,
+      "fu_note": null,
+      "fu_status": "INCLUDED",
+      "host": "a1-p5-fu-sac",
+      "reason": null,
+      "scope": "OK",
+      "status": "COMPLETE",
+      "tier_a": "TIER_A_PASS",
+      "tier_a_reason": "every Tier A part identical",
+      "tier_b": {
+        "classes": {
+          "actuator": {
+            "denominator": 6588,
+            "episodes": 12,
+            "episodes_fully_identical": 12,
+            "followup_rows": 6588,
+            "fraction": "6588/6588",
+            "fraction_decimal": "1.000000",
+            "identical_rows_by_position": 6588,
+            "original_rows": 6588
+          },
+          "combined": {
+            "denominator": 5708,
+            "episodes": 12,
+            "episodes_fully_identical": 12,
+            "followup_rows": 5708,
+            "fraction": "5708/5708",
+            "fraction_decimal": "1.000000",
+            "identical_rows_by_position": 5708,
+            "original_rows": 5708
+          },
+          "friction": {
+            "denominator": 6359,
+            "episodes": 12,
+            "episodes_fully_identical": 12,
+            "followup_rows": 6359,
+            "fraction": "6359/6359",
+            "fraction_decimal": "1.000000",
+            "identical_rows_by_position": 6359,
+            "original_rows": 6359
+          },
+          "mass": {
+            "denominator": 5661,
+            "episodes": 12,
+            "episodes_fully_identical": 12,
+            "followup_rows": 5661,
+            "fraction": "5661/5661",
+            "fraction_decimal": "1.000000",
+            "identical_rows_by_position": 5661,
+            "original_rows": 5661
+          }
+        },
+        "consequence": "none (descriptive)",
+        "definition": "per (class, episode 0-11): row i of the original vs row i of the follow-up, file order, exact text; fraction = identical / sum(max(n_orig, n_fu))"
+      }
+    }
+  ],
+  "completion_table": {
+    "a1_label": "STAGE 1 R2 CERTIFIED (academic route A1; LQ-3 campaign not performed)",
+    "label": "different protocol; not pooled",
+    "rows": [
+      {
+        "followup_cells": [],
+        "followup_included": null,
+        "method": "PPO",
+        "of": 3,
+        "original_complete": 3,
+        "task": "pick_and_place"
+      },
+      {
+        "followup_cells": [],
+        "followup_included": null,
+        "method": "PPO",
+        "of": 3,
+        "original_complete": 3,
+        "task": "push"
+      },
+      {
+        "followup_cells": [],
+        "followup_included": null,
+        "method": "PPO",
+        "of": 3,
+        "original_complete": 3,
+        "task": "switch"
+      },
+      {
+        "followup_cells": [
+          "11: INCLUDED"
+        ],
+        "followup_included": 1,
+        "method": "SAC",
+        "of": 3,
+        "original_complete": 2,
+        "task": "pick_and_place"
+      },
+      {
+        "followup_cells": [],
+        "followup_included": null,
+        "method": "SAC",
+        "of": 3,
+        "original_complete": 3,
+        "task": "push"
+      },
+      {
+        "followup_cells": [],
+        "followup_included": null,
+        "method": "SAC",
+        "of": 3,
+        "original_complete": 3,
+        "task": "switch"
+      },
+      {
+        "followup_cells": [],
+        "followup_included": null,
+        "method": "A2C",
+        "of": 3,
+        "original_complete": 3,
+        "task": "pick_and_place"
+      },
+      {
+        "followup_cells": [
+          "22: INCLUDED",
+          "33: INCLUDED"
+        ],
+        "followup_included": 2,
+        "method": "A2C",
+        "of": 3,
+        "original_complete": 1,
+        "task": "push"
+      },
+      {
+        "followup_cells": [],
+        "followup_included": null,
+        "method": "A2C",
+        "of": 3,
+        "original_complete": 3,
+        "task": "switch"
+      },
+      {
+        "followup_cells": [],
+        "followup_included": null,
+        "method": "TD3",
+        "of": 3,
+        "original_complete": 3,
+        "task": "pick_and_place"
+      },
+      {
+        "followup_cells": [
+          "33: INCLUDED"
+        ],
+        "followup_included": 1,
+        "method": "TD3",
+        "of": 3,
+        "original_complete": 2,
+        "task": "push"
+      },
+      {
+        "followup_cells": [],
+        "followup_included": null,
+        "method": "TD3",
+        "of": 3,
+        "original_complete": 3,
+        "task": "switch"
+      },
+      {
+        "followup_cells": [],
+        "followup_included": null,
+        "method": "DDPG",
+        "of": 3,
+        "original_complete": 3,
+        "task": "pick_and_place"
+      },
+      {
+        "followup_cells": [
+          "22: INCLUDED"
+        ],
+        "followup_included": 1,
+        "method": "DDPG",
+        "of": 3,
+        "original_complete": 2,
+        "task": "push"
+      },
+      {
+        "followup_cells": [],
+        "followup_included": null,
+        "method": "DDPG",
+        "of": 3,
+        "original_complete": 3,
+        "task": "switch"
+      }
+    ],
+    "rule": "Descriptive counts of cells only. Original production and follow-up are shown in separate columns and are never combined in any inferential analysis. A follow-up cell counts only if INCLUDED (COMPLETE, TIER_A_PASS, full planned grid); a NOT_CHECKABLE cell is never counted as a success."
+  },
+  "descriptive_only": true,
+  "disclosures_FU_1_9": [
+    {
+      "text": "These 5 cells were selected because they failed a pre-evaluation data-sufficiency rule (push calibration; pick diagnoser split). The follow-up set is selected by that outcome.",
+      "title": "Selection."
+    },
+    {
+      "text": "The follow-up cells use more calibration episodes (push: 150 instead of 30) or diagnosis episodes (SAC pick 11: 36 per class instead of 12) than the 40 completed cells, so their V5 monitor or diagnoser is not built under the same protocol.",
+      "title": "Protocol."
+    },
+    {
+      "text": "Each follow-up host differs from the method's original production host, and runs a code copy that differs from the production copy in one file only (FU-1.4).",
+      "title": "Host."
+    },
+    {
+      "text": "It was a single attempt, decided before any follow-up result. A cell that stops again stays STOPPED.",
+      "title": "One attempt."
+    },
+    {
+      "text": "Proposal v1 proposed 60, v2/v3 proposed 90, and file 06 recomputed the counts from calibration data only. The owner chose 150 and 36, fixed by this signature before any follow-up host existed.",
+      "title": "Counts history."
+    }
+  ],
+  "followup": "FU-1",
+  "k1_k2_facts_S3_6_8": [
+    "with k = 1 cell, every replicate draws the same cell, so the interval has zero width;",
+    "with k = 2 cells (equal size, 10 normal pairs each), the lower bound equals the worse cell's difference (and the upper bound the better cell's), because about a quarter of the replicates draw the worse cell twice."
+  ],
+  "labels": {
+    "A1": "STAGE 1 R2 CERTIFIED (academic route A1; LQ-3 campaign not performed)",
+    "P5-main follow-up": "P5 follow-up FU-1, SAC × pick_and_place × 11 only, post-hoc protocol change after a cell-level stop (collect-diagnosis 36 per class instead of 12), disturbance 0.008, descriptive only, follow-up host (not the method's production host), not pooled with or comparable to P5-main",
+    "P5-push follow-up": "P5 follow-up FU-1, push, post-hoc protocol change after cell-level stops (calibrate 150 instead of 30), disturbance 0.0 (all modes), descriptive only, follow-up hosts (not the methods' production hosts), not pooled with or comparable to P5-push"
+  },
+  "not_computed": [
+    "no McNemar or Holm p-value;",
+    "no bootstrap interval;",
+    "no non-inferiority verdict;",
+    "no D-MINCELLS test status;",
+    "no significance level;",
+    "no pass/fail judgement."
+  ],
+  "not_computed_reason": "With 1-2 cells per method, the k = 1 and k = 2 facts of S3-6.8 are stated once as the reason.",
+  "pooling": "none: the two follow-up blocks are never mixed, and no follow-up number enters, replaces or is pooled with any P5-main or P5-push result of the original production (FU-1.8, S3-6.6)",
+  "schema": "p5_fu_describe_v1",
+  "unit": "episode",
+  "wilson_limitation_S3_4_D_8_4": "the Wilson 95% intervals for the detection, false-alarm and accuracy rates treat episodes as independent and do not account for the clustering of episodes within cells; they are descriptive and may be narrower than intervals that account for clustering."
+}
