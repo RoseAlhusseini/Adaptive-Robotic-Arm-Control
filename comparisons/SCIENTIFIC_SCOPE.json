@@ -1,0 +1,33 @@
+{
+  "evidence_label": "STAGE 1 R2 CERTIFIED (academic route A1; LQ-3 campaign not performed)",
+  "original_production_labels": {
+    "A1": "STAGE 1 R2 CERTIFIED (academic route A1; LQ-3 campaign not performed)",
+    "P5-main": "Five-method P5 (Stage 3), V5 canonical Option C (bundle 4533b08d...), severe, episode-level diagnosis, ideal simulated sensors, disturbance 0.008, c-4 within-host; method confounded with host; confirmatory within method only; D-REC R-a: recoveries observed in evaluation episodes only",
+    "P5-push": "Five-method P5 (Stage 3), V5 canonical Option C (bundle 4533b08d...), severe, episode-level diagnosis, ideal simulated sensors, disturbance 0.0 (all modes), exploratory, configuration chosen after pilot outcomes (see disclosure), not comparable with P5-main, c-4 within-host; method confounded with host",
+    "between_methods": "method confounded with host (one c-4 host per method)"
+  },
+  "followup_labels": {
+    "A1": "STAGE 1 R2 CERTIFIED (academic route A1; LQ-3 campaign not performed)",
+    "P5-main follow-up": "P5 follow-up FU-1, SAC Ã— pick_and_place Ã— 11 only, post-hoc protocol change after a cell-level stop (collect-diagnosis 36 per class instead of 12), disturbance 0.008, descriptive only, follow-up host (not the method's production host), not pooled with or comparable to P5-main",
+    "P5-push follow-up": "P5 follow-up FU-1, push, post-hoc protocol change after cell-level stops (calibrate 150 instead of 30), disturbance 0.0 (all modes), descriptive only, follow-up hosts (not the methods' production hosts), not pooled with or comparable to P5-push"
+  },
+  "followup_not_computed": [
+    "no McNemar or Holm p-value;",
+    "no bootstrap interval;",
+    "no non-inferiority verdict;",
+    "no D-MINCELLS test status;",
+    "no significance level;",
+    "no pass/fail judgement."
+  ],
+  "wilson_clustering_warning": "the Wilson 95% intervals for the detection, false-alarm and accuracy rates treat episodes as independent and do not account for the clustering of episodes within cells; they are descriptive and may be narrower than intervals that account for clustering.",
+  "matched_comparison": "only matched Phase 1-4 primary; IK/PID is conventional; no new inference",
+  "fault_contrasts": "descriptive paired assigned-fault subgroups, intention-to-shift; actual-injection diagnosis separate",
+  "primary_best": "observed finite-set success; post-hoc secondary ordering only; Push has ten tied phase/method cells",
+  "reuse": "existing completed verification reused; no numerical recalculation, training or simulation for publication inclusion",
+  "prohibited_claims": [
+    "universal method/phase winner",
+    "new inferential verdict",
+    "complete runtime certification",
+    "production footage from independent studies"
+  ]
+}

@@ -1,0 +1,6 @@
+path,sha256,source_id,caption_location,status
+figures/MATCHED_push.png,5984d9e56805bf668732990656211b5994f23b7dcb6967bdb4ba2a432b364038,S2M,README.md; retain the matching caption and source labels when reusing this image,"derived descriptive view, not a new experiment"
+figures/MATCHED_pick_and_place.png,9cb47d1d430c5bf152d3aa028ab72d5ca41159414870c215a8b4e9a81b1826d9,S2M,README.md; retain the matching caption and source labels when reusing this image,"derived descriptive view, not a new experiment"
+figures/MATCHED_switch.png,735d37e74fdc8f7aeacac759f42804ff8b5290397c68fb826a7fa6e01d3fb0c6,S2M,README.md; retain the matching caption and source labels when reusing this image,"derived descriptive view, not a new experiment"
+figures/P5_ORIGINAL_FAULT_ROBUSTNESS.png,94632c11a8b15830e2198e0eeeb8c2879415710b77fbe51255caae82b876612d,E5O,README.md; retain the matching caption and source labels when reusing this image,"derived descriptive view, not a new experiment"
+figures/FU1_FAULT_ROBUSTNESS.png,189ac70da85045d8394f1e92f016aeaade79eeb7cfd12e2f3e6605bc130f1f4a,E5F,README.md; retain the matching caption and source labels when reusing this image,"derived descriptive view, not a new experiment"

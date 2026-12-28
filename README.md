@@ -1,4 +1,4 @@
-# Robotic Arm Research - Capstone
+# Adaptive Robotic Arm Control
 
 This Capstone presents five phases of robotic control research and their verified simulation evidence. It covers **Push, Pick and Place, and Switch**, with **PPO, SAC, A2C, DDPG and TD3**. Source, results and figures are retained within their original study scopes. No real-hardware performance or universal best algorithm is claimed.
 
@@ -37,6 +37,8 @@ The research used a six-joint UR5e arm and separately modeled Robotiq gripper in
 In [Pure RL](studies/pure_rl_five_methods/README.md), policies act directly. In [Fixed Residual RL](studies/residual_fixed_comparison/README.md), they add bounded corrections over shared IK/PID. Each comparison has five methods x three tasks x three training seeds, 300,000 interactions per learned run and 100 final evaluation seeds per selected checkpoint. Checkpoint selection uses separate validation data.
 
 ## Verified findings
+
+The [matched comparison supplement](comparisons/README.md) gives direct Phase 1-4 comparisons across all five RL methods and three tasks, plus separately labeled original-production and FU-1 fault contrasts. Highest observed matched success is PPO P3 for Pick (291/300) and SAC P2 for Switch (297/300). Push has ten phase/method ties at 300/300; TD3 P2 is the lowest-final-error member and SAC P2 the lowest-effort member. These are descriptive finite-set results, not an overall winner or a new inferential decision. The conventional IK/PID reference remains separate from the five RL algorithms.
 
 - **Pure RL:** all five methods achieved 0/300 Pick-and-Place successes. PPO achieved 300/300 on Push and is the clear winner under the archived paired familywise rule. PPO and SAC each achieved 300/300 on Switch; no clear Switch winner was supported.
 - **Fixed Residual RL:** all five methods achieved 300/300 on Push. Pick success ranged from 280/300 to 287/300. No task supported a clear five-way winner under the archived comparison rule.
