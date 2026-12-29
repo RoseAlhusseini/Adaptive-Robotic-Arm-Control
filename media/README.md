@@ -1,0 +1,24 @@
+# Phase 1–4 MuJoCo replay demonstrations
+
+> New MuJoCo replay demonstration — not original benchmark footage.
+
+Twelve genuine fixed-seed recordings: nine native task successes and three native task failures. These are illustrative single episodes, not a new evaluation or aggregate success-rate comparison. Failed Switch clips are retained. All learned-controller clips use one approved SAC training-seed-11 cell, not all five algorithms.
+
+| Phase | Push | Pick and Place | Switch |
+|---|---|---|---|
+| [Phase 1 — IK/PID Baseline](phase_1/README.md) | [SUCCESS](phase_1/push_success_seed5000000.mp4) | [SUCCESS](phase_1/pick_and_place_success_seed5000000.mp4) | [FAILURE](phase_1/switch_failure_seed5000000.mp4) |
+| [Phase 2 — Bounded Residual Reinforcement Learning](phase_2/README.md) | [SUCCESS](phase_2/push_success_seed5000000.mp4) | [SUCCESS](phase_2/pick_and_place_success_seed5000000.mp4) | [SUCCESS](phase_2/switch_success_seed5000000.mp4) |
+| [Phase 3 — Counterfactual Arbitration](phase_3/README.md) | [SUCCESS](phase_3/push_success_seed5000000.mp4) | [SUCCESS](phase_3/pick_and_place_success_seed5000000.mp4) | [FAILURE](phase_3/switch_failure_seed5000000.mp4) |
+| [Phase 4 — Event-Triggered Arbitration](phase_4/README.md) | [SUCCESS](phase_4/push_success_seed5000000.mp4) | [SUCCESS](phase_4/pick_and_place_success_seed5000000.mp4) | [FAILURE](phase_4/switch_failure_seed5000000.mp4) |
+
+Each link opens/downloads the actual repository MP4; inline playback is not promised. All files are H.264 MP4, under 1 MB each, and were decoded in full. Rendering is 640×480 plus an 80-pixel caption band. Checksums and configuration identities: [PROVENANCE.csv](PROVENANCE.csv) and [VIDEO_SHA256SUMS](VIDEO_SHA256SUMS).
+
+The fixed evaluation seed is 5,000,000, with a 600-step cap and disturbance standard deviation 0.008. Recovery is requested consistently; the finalized wrapper activates it only for Pick and Place. No scene, controller, checkpoint, normalizer or success threshold was altered.
+
+[Switch diagnosis](diagnostics/README.md) explains why time-limit extension is not currently supported. Contact, depression and geometric success conditions must be distinguished.
+
+Ten trajectory digests were persisted and none exactly matches the original historical trajectory; two Phase 2 digests were lost during final sidecar serialization. Their native outcome records were recovered from saved transition logs without replaying the episodes; video hashes and complete decoding are verified. Unavailable fields are explicit in PROVENANCE.csv. Do not interpret these clips as exact historical reproduction.
+
+Required runtime versions were MuJoCo 3.8.1, NumPy 2.4.6, Torch 2.12.0+cpu and SB3 2.8.0; Python 3.12.1 on Windows. These differ from the historical Linux host. No training or new benchmark calculations occurred.
+
+[Rights clearance](RIGHTS_CLEARANCE.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Asset license mapping](ASSET_LICENSE_MAP.csv)

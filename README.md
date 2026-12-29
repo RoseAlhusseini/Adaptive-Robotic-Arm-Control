@@ -22,7 +22,7 @@ Historical development used a SAC-based hybrid chain. The independent Pure RL an
 | Pick and Place | The cube is placed inside the target box and released. |
 | Switch | Button depression exceeds 0.008 m with the prescribed physical contact and end-effector position checks. |
 
-The research used a six-joint UR5e arm and separately modeled Robotiq gripper in MuJoCo. Robot scene XMLs and meshes are withheld because redistribution rights are unresolved; this source release is not a self-contained simulator installation.
+The research used a six-joint UR5e arm and separately modeled Robotiq gripper in MuJoCo. Robot scene XMLs, meshes and model bundles are not included in this source release, so it is not a self-contained simulator installation. The separately documented replay media has verified third-party asset provenance and bundled license notices; no runtime asset bundle is added by that media release.
 
 ## Five reinforcement-learning algorithms
 
@@ -70,6 +70,12 @@ requirements.txt contains broad historical minimums, not a verified lock. Instal
 
 ## Figures, media and publication scope
 
-Owner-controlled, verified figures are included. No video, video-derived preview, binary model or unverified third-party robot asset is distributed. No historical recording is presented as final production footage. Protocol JSONs are explicitly annotated publication views: scientific settings are unchanged, while non-scientific exclusions wording and byte identities differ from the original frozen files. Original evidence remains preserved privately.
+Owner-controlled, verified figures are included. The separately documented Phase 1?4 replay media retains genuine success and failure examples, provenance, checksums and third-party notices. No binary model or robot runtime asset is distributed. No historical recording is presented as final production footage. Protocol JSONs are explicitly annotated publication views: scientific settings are unchanged, while non-scientific exclusions wording and byte identities differ from the original frozen files. Original evidence remains preserved privately.
 
-[Publication permissions](docs/PUBLICATION_PERMISSIONS.md) document scope. No third-party license or runtime certification is implied, and no license grant is invented for materials whose rights are unresolved.
+[Publication permissions](docs/PUBLICATION_PERMISSIONS.md) document scope. Third-party licenses applicable to the replay media are documented in [media notices](media/THIRD_PARTY_NOTICES.md). No runtime certification or license grant over other unresolved materials is implied.
+
+## Phase 1?4 replay demonstrations
+
+[View the 12 verified MuJoCo replay videos](media/README.md), including the three failed Switch demonstrations. These are newly recorded fixed-seed demonstrations, not original benchmark footage or updated benchmark success-rate evidence. [Provenance and checksums](media/PROVENANCE.csv), [Switch diagnosis](media/diagnostics/README.md), and [third-party notices](media/THIRD_PARTY_NOTICES.md) accompany the clips.
+
+Earlier asset/media status documents describe the initial source-only release. The new media clearance applies only to these exact 12 recordings and does not add a runnable simulator bundle or certify other research runtime dependencies.
