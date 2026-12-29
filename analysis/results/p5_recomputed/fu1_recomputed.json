@@ -1,0 +1,97 @@
+{
+ "A2C|push|22": {
+  "rows": 200,
+  "success": {
+   "error|normal": "10/10",
+   "error|shift": "37/40",
+   "pid|normal": "10/10",
+   "pid|shift": "40/40",
+   "v4|normal": "10/10",
+   "v4|shift": "40/40",
+   "v5|normal": "10/10",
+   "v5|shift": "39/40"
+  },
+  "v5_vs_v4_b": 0,
+  "v5_vs_v4_c": 1,
+  "injected": 40,
+  "detected": 40,
+  "false_alarms": 0,
+  "diag_accuracy": 1.0
+ },
+ "A2C|push|33": {
+  "rows": 200,
+  "success": {
+   "error|normal": "10/10",
+   "error|shift": "35/40",
+   "pid|normal": "10/10",
+   "pid|shift": "40/40",
+   "v4|normal": "10/10",
+   "v4|shift": "40/40",
+   "v5|normal": "10/10",
+   "v5|shift": "35/40"
+  },
+  "v5_vs_v4_b": 0,
+  "v5_vs_v4_c": 5,
+  "injected": 40,
+  "detected": 39,
+  "false_alarms": 0,
+  "diag_accuracy": 0.98
+ },
+ "DDPG|push|22": {
+  "rows": 200,
+  "success": {
+   "error|normal": "10/10",
+   "error|shift": "40/40",
+   "pid|normal": "10/10",
+   "pid|shift": "40/40",
+   "v4|normal": "10/10",
+   "v4|shift": "40/40",
+   "v5|normal": "10/10",
+   "v5|shift": "40/40"
+  },
+  "v5_vs_v4_b": 0,
+  "v5_vs_v4_c": 0,
+  "injected": 40,
+  "detected": 38,
+  "false_alarms": 0,
+  "diag_accuracy": 0.96
+ },
+ "SAC|pick_and_place|11": {
+  "rows": 200,
+  "success": {
+   "error|normal": "10/10",
+   "error|shift": "32/40",
+   "pid|normal": "10/10",
+   "pid|shift": "32/40",
+   "v4|normal": "10/10",
+   "v4|shift": "34/40",
+   "v5|normal": "10/10",
+   "v5|shift": "36/40"
+  },
+  "v5_vs_v4_b": 3,
+  "v5_vs_v4_c": 1,
+  "injected": 40,
+  "detected": 38,
+  "false_alarms": 0,
+  "diag_accuracy": 0.96
+ },
+ "TD3|push|33": {
+  "rows": 200,
+  "success": {
+   "error|normal": "10/10",
+   "error|shift": "40/40",
+   "pid|normal": "10/10",
+   "pid|shift": "40/40",
+   "v4|normal": "10/10",
+   "v4|shift": "40/40",
+   "v5|normal": "10/10",
+   "v5|shift": "40/40"
+  },
+  "v5_vs_v4_b": 0,
+  "v5_vs_v4_c": 0,
+  "injected": 40,
+  "detected": 38,
+  "false_alarms": 0,
+  "diag_accuracy": 0.96
+ }
+}

@@ -1,0 +1,11 @@
+P2 pick_and_place Phase 2 - Bounded residual learning/results/hybrid_residual_v2/pick_and_place/benchmark/benchmark_episodes.csv: rows=1600 groups=16 checks=48 mismatches=0 manifest_hash=MATCH
+P2 push Phase 2 - Bounded residual learning/results/hybrid_residual_v2/push/benchmark/benchmark_episodes.csv: rows=1600 groups=16 checks=48 mismatches=0 manifest_hash=MATCH
+P2 switch Phase 2 - Bounded residual learning/results/hybrid_residual_v2/switch/benchmark/benchmark_episodes.csv: rows=1600 groups=16 checks=48 mismatches=0 manifest_hash=MATCH
+P3 pick_and_place Phase 3 - Counterfactual arbitration/results/counterfactual/pick_and_place/benchmark/episodes.csv: rows=1600 groups=16 checks=48 mismatches=0 manifest_hash=MATCH
+P3 push Phase 3 - Counterfactual arbitration/results/counterfactual/push/benchmark/episodes.csv: rows=1600 groups=16 checks=48 mismatches=0 manifest_hash=MATCH
+P3 switch Phase 3 - Counterfactual arbitration/results/counterfactual/switch/benchmark/episodes.csv: rows=1600 groups=16 checks=48 mismatches=0 manifest_hash=MATCH
+P4 pick_and_place Phase 4 - Event triggered arbitration/results/event_triggered/pick_and_place/benchmark/episodes.csv: rows=600 groups=20 checks=60 mismatches=0 manifest_hash=MATCH
+P4 push Phase 4 - Event triggered arbitration/results/event_triggered/push/benchmark/episodes.csv: rows=600 groups=20 checks=60 mismatches=0 manifest_hash=MATCH
+P4 switch Phase 4 - Event triggered arbitration/results/event_triggered/switch/benchmark/episodes.csv: rows=600 groups=20 checks=60 mismatches=0 manifest_hash=MATCH
+pure_rl_five_methods all studies/pure_rl_five_methods/results/PURE_RL_FINAL_EPISODES.csv.gz: rows=4800 groups=18 checks=54 mismatches=0 manifest_hash=MATCH
+residual_fixed_comparison all studies/residual_fixed_comparison/results/RESIDUAL_RL_FINAL_EPISODES.csv.gz: rows=5100 groups=21 checks=63 mismatches=0 manifest_hash=MATCH

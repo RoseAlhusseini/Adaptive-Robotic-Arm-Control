@@ -81,3 +81,7 @@ Owner-controlled, verified figures are included. The separately documented Phase
 Earlier asset/media status documents describe the initial source-only release. The new media clearance applies only to these exact 12 recordings and does not add a runnable simulator bundle or certify other research runtime dependencies.
 
 The media collection preserves the original 12 seed-5,000,000 recordings, including their three failed Switch examples, and adds three explicitly preselected historical-success Switch replays at seed 5,000,001. Phase 1 matches the recorded historical trajectory digest; Phases 3 and 4 match the historical outcomes and step counts but not the trajectory digests. These additions do not change scientific results or benchmark success rates.
+
+## Recomputed results
+
+[analysis/](analysis/README.md) contains read-only scripts and tables that reproduce the published Phase 1–5, FU-1 (descriptive), Pure RL and Fixed Residual RL numbers from the saved episode records.

@@ -1,0 +1,782 @@
+{
+ "PPO|pick_and_place": {
+  "injected": 120,
+  "detected": 120,
+  "false_alarms": 0,
+  "normal": 30,
+  "delay_median": 7.0,
+  "delay_mean": 16.9,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "confusion": {
+   "normal": {
+    "normal": 30,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "mass": {
+    "normal": 0,
+    "mass": 30,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "friction": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 30,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "actuator": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 30,
+    "combined": 0,
+    "other": 0
+   },
+   "combined": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 30,
+    "other": 0
+   }
+  }
+ },
+ "PPO|switch": {
+  "injected": 120,
+  "detected": 111,
+  "false_alarms": 0,
+  "normal": 30,
+  "delay_median": 3.0,
+  "delay_mean": 66.5,
+  "accuracy": 0.94,
+  "macro_f1": 0.9386,
+  "confusion": {
+   "normal": {
+    "normal": 30,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "mass": {
+    "normal": 9,
+    "mass": 21,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "friction": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 30,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "actuator": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 30,
+    "combined": 0,
+    "other": 0
+   },
+   "combined": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 30,
+    "other": 0
+   }
+  }
+ },
+ "PPO|push": {
+  "injected": 120,
+  "detected": 117,
+  "false_alarms": 0,
+  "normal": 30,
+  "delay_median": 3.0,
+  "delay_mean": 53.9,
+  "accuracy": 0.98,
+  "macro_f1": 0.9799,
+  "confusion": {
+   "normal": {
+    "normal": 30,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "mass": {
+    "normal": 0,
+    "mass": 30,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "friction": {
+    "normal": 3,
+    "mass": 0,
+    "friction": 27,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "actuator": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 30,
+    "combined": 0,
+    "other": 0
+   },
+   "combined": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 30,
+    "other": 0
+   }
+  }
+ },
+ "SAC|pick_and_place": {
+  "injected": 80,
+  "detected": 79,
+  "false_alarms": 0,
+  "normal": 20,
+  "delay_median": 4.0,
+  "delay_mean": 18.4,
+  "accuracy": 0.99,
+  "macro_f1": 0.99,
+  "confusion": {
+   "normal": {
+    "normal": 20,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "mass": {
+    "normal": 0,
+    "mass": 20,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "friction": {
+    "normal": 1,
+    "mass": 0,
+    "friction": 19,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "actuator": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 20,
+    "combined": 0,
+    "other": 0
+   },
+   "combined": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 20,
+    "other": 0
+   }
+  }
+ },
+ "SAC|switch": {
+  "injected": 120,
+  "detected": 118,
+  "false_alarms": 0,
+  "normal": 30,
+  "delay_median": 3.0,
+  "delay_mean": 72.5,
+  "accuracy": 0.98,
+  "macro_f1": 0.98,
+  "confusion": {
+   "normal": {
+    "normal": 30,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "mass": {
+    "normal": 2,
+    "mass": 28,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "friction": {
+    "normal": 0,
+    "mass": 1,
+    "friction": 29,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "actuator": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 30,
+    "combined": 0,
+    "other": 0
+   },
+   "combined": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 30,
+    "other": 0
+   }
+  }
+ },
+ "SAC|push": {
+  "injected": 120,
+  "detected": 112,
+  "false_alarms": 1,
+  "normal": 30,
+  "delay_median": 3.0,
+  "delay_mean": 39.2,
+  "accuracy": 0.94,
+  "macro_f1": 0.9392,
+  "confusion": {
+   "normal": {
+    "normal": 29,
+    "mass": 0,
+    "friction": 1,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "mass": {
+    "normal": 0,
+    "mass": 30,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "friction": {
+    "normal": 8,
+    "mass": 0,
+    "friction": 22,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "actuator": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 30,
+    "combined": 0,
+    "other": 0
+   },
+   "combined": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 30,
+    "other": 0
+   }
+  }
+ },
+ "A2C|pick_and_place": {
+  "injected": 120,
+  "detected": 120,
+  "false_alarms": 0,
+  "normal": 30,
+  "delay_median": 6.5,
+  "delay_mean": 19.0,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "confusion": {
+   "normal": {
+    "normal": 30,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "mass": {
+    "normal": 0,
+    "mass": 30,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "friction": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 30,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "actuator": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 30,
+    "combined": 0,
+    "other": 0
+   },
+   "combined": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 30,
+    "other": 0
+   }
+  }
+ },
+ "A2C|switch": {
+  "injected": 120,
+  "detected": 115,
+  "false_alarms": 0,
+  "normal": 30,
+  "delay_median": 3.0,
+  "delay_mean": 69.9,
+  "accuracy": 0.9667,
+  "macro_f1": 0.9664,
+  "confusion": {
+   "normal": {
+    "normal": 30,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "mass": {
+    "normal": 5,
+    "mass": 25,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "friction": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 30,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "actuator": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 30,
+    "combined": 0,
+    "other": 0
+   },
+   "combined": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 30,
+    "other": 0
+   }
+  }
+ },
+ "A2C|push": {
+  "injected": 40,
+  "detected": 40,
+  "false_alarms": 0,
+  "normal": 10,
+  "delay_median": 4.0,
+  "delay_mean": 58.3,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "confusion": {
+   "normal": {
+    "normal": 10,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "mass": {
+    "normal": 0,
+    "mass": 10,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "friction": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 10,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "actuator": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 10,
+    "combined": 0,
+    "other": 0
+   },
+   "combined": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 10,
+    "other": 0
+   }
+  }
+ },
+ "TD3|pick_and_place": {
+  "injected": 120,
+  "detected": 120,
+  "false_alarms": 0,
+  "normal": 30,
+  "delay_median": 5.5,
+  "delay_mean": 16.9,
+  "accuracy": 0.9933,
+  "macro_f1": 0.9933,
+  "confusion": {
+   "normal": {
+    "normal": 30,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "mass": {
+    "normal": 0,
+    "mass": 30,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "friction": {
+    "normal": 1,
+    "mass": 0,
+    "friction": 29,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "actuator": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 30,
+    "combined": 0,
+    "other": 0
+   },
+   "combined": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 30,
+    "other": 0
+   }
+  }
+ },
+ "TD3|switch": {
+  "injected": 120,
+  "detected": 114,
+  "false_alarms": 0,
+  "normal": 30,
+  "delay_median": 3.0,
+  "delay_mean": 71.3,
+  "accuracy": 0.9333,
+  "macro_f1": 0.9329,
+  "confusion": {
+   "normal": {
+    "normal": 30,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "mass": {
+    "normal": 6,
+    "mass": 24,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "friction": {
+    "normal": 0,
+    "mass": 1,
+    "friction": 29,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "actuator": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 30,
+    "combined": 0,
+    "other": 0
+   },
+   "combined": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 3,
+    "combined": 27,
+    "other": 0
+   }
+  }
+ },
+ "TD3|push": {
+  "injected": 80,
+  "detected": 77,
+  "false_alarms": 0,
+  "normal": 20,
+  "delay_median": 3.0,
+  "delay_mean": 42.1,
+  "accuracy": 0.97,
+  "macro_f1": 0.9698,
+  "confusion": {
+   "normal": {
+    "normal": 20,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "mass": {
+    "normal": 0,
+    "mass": 20,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "friction": {
+    "normal": 3,
+    "mass": 0,
+    "friction": 17,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "actuator": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 20,
+    "combined": 0,
+    "other": 0
+   },
+   "combined": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 20,
+    "other": 0
+   }
+  }
+ },
+ "DDPG|pick_and_place": {
+  "injected": 120,
+  "detected": 120,
+  "false_alarms": 0,
+  "normal": 30,
+  "delay_median": 7.0,
+  "delay_mean": 16.9,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "confusion": {
+   "normal": {
+    "normal": 30,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "mass": {
+    "normal": 0,
+    "mass": 30,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "friction": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 30,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "actuator": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 30,
+    "combined": 0,
+    "other": 0
+   },
+   "combined": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 30,
+    "other": 0
+   }
+  }
+ },
+ "DDPG|switch": {
+  "injected": 120,
+  "detected": 115,
+  "false_alarms": 0,
+  "normal": 30,
+  "delay_median": 3.0,
+  "delay_mean": 70.4,
+  "accuracy": 0.9667,
+  "macro_f1": 0.9664,
+  "confusion": {
+   "normal": {
+    "normal": 30,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "mass": {
+    "normal": 5,
+    "mass": 25,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "friction": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 30,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "actuator": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 30,
+    "combined": 0,
+    "other": 0
+   },
+   "combined": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 30,
+    "other": 0
+   }
+  }
+ },
+ "DDPG|push": {
+  "injected": 80,
+  "detected": 78,
+  "false_alarms": 1,
+  "normal": 20,
+  "delay_median": 3.0,
+  "delay_mean": 46.4,
+  "accuracy": 0.98,
+  "macro_f1": 0.9799,
+  "confusion": {
+   "normal": {
+    "normal": 20,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "mass": {
+    "normal": 0,
+    "mass": 20,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "friction": {
+    "normal": 2,
+    "mass": 0,
+    "friction": 18,
+    "actuator": 0,
+    "combined": 0,
+    "other": 0
+   },
+   "actuator": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 20,
+    "combined": 0,
+    "other": 0
+   },
+   "combined": {
+    "normal": 0,
+    "mass": 0,
+    "friction": 0,
+    "actuator": 0,
+    "combined": 20,
+    "other": 0
+   }
+  }
+ }
+}
