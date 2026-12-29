@@ -76,6 +76,8 @@ Owner-controlled, verified figures are included. The separately documented Phase
 
 ## Phase 1?4 replay demonstrations
 
-[View the 12 verified MuJoCo replay videos](media/README.md), including the three failed Switch demonstrations. These are newly recorded fixed-seed demonstrations, not original benchmark footage or updated benchmark success-rate evidence. [Provenance and checksums](media/PROVENANCE.csv), [Switch diagnosis](media/diagnostics/README.md), and [third-party notices](media/THIRD_PARTY_NOTICES.md) accompany the clips.
+[View the 15 verified MuJoCo replay videos](media/README.md), including the three failed Switch demonstrations. These are newly recorded fixed-seed demonstrations, not original benchmark footage or updated benchmark success-rate evidence. [Provenance and checksums](media/PROVENANCE.csv), [Switch diagnosis](media/diagnostics/README.md), and [third-party notices](media/THIRD_PARTY_NOTICES.md) accompany the clips.
 
 Earlier asset/media status documents describe the initial source-only release. The new media clearance applies only to these exact 12 recordings and does not add a runnable simulator bundle or certify other research runtime dependencies.
+
+The media collection preserves the original 12 seed-5,000,000 recordings, including their three failed Switch examples, and adds three explicitly preselected historical-success Switch replays at seed 5,000,001. Phase 1 matches the recorded historical trajectory digest; Phases 3 and 4 match the historical outcomes and step counts but not the trajectory digests. These additions do not change scientific results or benchmark success rates.

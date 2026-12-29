@@ -2,7 +2,9 @@
 
 > New MuJoCo replay demonstration — not original benchmark footage.
 
-Twelve genuine fixed-seed recordings: nine native task successes and three native task failures. These are illustrative single episodes, not a new evaluation or aggregate success-rate comparison. Failed Switch clips are retained. All learned-controller clips use one approved SAC training-seed-11 cell, not all five algorithms.
+Fifteen genuine MuJoCo replay recordings: the original twelve fixed-seed examples (nine native successes and three failures) plus three additional preselected historical-success Switch replays. The original clips and failure labels are preserved. These are illustrative single episodes, not a new evaluation or aggregate success-rate comparison. Failed Switch clips are retained. All learned-controller clips use one approved SAC training-seed-11 cell, not all five algorithms.
+
+## Original twelve recordings — seed 5,000,000
 
 | Phase | Push | Pick and Place | Switch |
 |---|---|---|---|
@@ -22,3 +24,20 @@ Ten trajectory digests were persisted and none exactly matches the original hist
 Required runtime versions were MuJoCo 3.8.1, NumPy 2.4.6, Torch 2.12.0+cpu and SB3 2.8.0; Python 3.12.1 on Windows. These differ from the historical Linux host. No training or new benchmark calculations occurred.
 
 [Rights clearance](RIGHTS_CLEARANCE.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Asset license mapping](ASSET_LICENSE_MAP.csv)
+
+
+## Three additional preselected Switch success examples
+
+> New replay of a preselected historically successful episode — not original benchmark footage.
+
+The collection now contains 15 videos: the original 12 recordings above plus these three additional examples. The original three failed Switch clips remain unchanged; none was replaced. Both sets keep the original 600-step limit and all controller, physics, checkpoint, normalization and native success criteria.
+
+| Phase | Algorithm | Evaluation seed | Actual / historical steps | Native outcome | Recorded trajectory digest | Video |
+|---|---|---:|---:|---|---|---|
+| 1 | IK/PID baseline | 5000001 | 109 / 109 | SUCCESS | Matches historical record | [MP4](phase_1/switch_success_seed5000001.mp4) |
+| 3 | SAC, training seed 11 | 5000001 | 114 / 114 | SUCCESS | Does not match historical record | [MP4](phase_3/switch_success_seed5000001.mp4) |
+| 4 | SAC, training seed 11 | 5000001 | 107 / 107 | SUCCESS | Does not match historical record | [MP4](phase_4/switch_success_seed5000001.mp4) |
+
+These episodes were selected from original native-success records before replay, using the earliest such primary-evaluation seed for each phase. This disclosed post-hoc selection supplies success examples; it does not change scientific results, benchmark success rates or the interpretation of the original failures. A matching digest concerns the recorded actions/observations, not every internal simulator state. All three clips are new footage even where a digest matches.
+
+[Additional provenance and historical comparison](ADDITIONAL_SWITCH_PROVENANCE.csv) · [All 15 video checksums](VIDEO_SHA256SUMS). The original PROVENANCE.csv and its two unavailable Phase 2 trajectory digests remain unchanged.
