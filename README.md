@@ -6,7 +6,7 @@ This Capstone develops and evaluates a hybrid controller for a simulated six-joi
 
 > **Algorithm recommendation.** SAC was the best-supported overall reinforcement learning algorithm for the three simulated robotic tasks under the project's evaluation criteria. TD3 was a close alternative, and the observed difference was not statistically significant. This recommendation is specific to the evaluated controllers, tasks and experimental conditions.
 >
-> The recommended *algorithm* is not the same as the best *controller configuration*: under nominal conditions the strongest configuration was SAC as a bounded residual on IK/PID (Phase 2), and under injected dynamics changes the Phase 5 monitor (V5) matched or improved on V4 for Pick and Place and Switch. The selection rule was applied retrospectively (SAC 96.1 % vs TD3 95.0 % equal-task-weighted Phase 2-4 success).
+> The recommended *algorithm* is not the same as the best *controller configuration*: under nominal conditions the strongest configuration was SAC as a bounded residual on IK/PID (Phase 2), and under injected dynamics changes the Phase 5 monitor (V5) matched or improved on V4 for Pick and Place and Switch. SAC achieved the highest equal-task-weighted success rate in the independent Fixed Residual RL study (96.1%), followed by TD3 (95.0%). The difference was not statistically significant. These values come from the independent study, not from the certified Phase 2-4 evaluation (certified Phase 2: SAC 98.6 %, TD3 98.3 %); the selection rule was applied retrospectively.
 
 ## Contents
 
@@ -131,7 +131,7 @@ See the [production evidence and seven figures](Phase%205%20-%20Dynamics%20monit
 
 [View the 15 verified MuJoCo replay videos](media/README.md), including the three failed Switch demonstrations. These are newly recorded fixed-seed demonstrations, not original benchmark footage or updated benchmark success-rate evidence. [Provenance and checksums](media/PROVENANCE.csv), [Switch diagnosis](media/diagnostics/README.md), and [third-party notices](media/THIRD_PARTY_NOTICES.md) accompany the clips.
 
-Earlier asset/media status documents describe the initial source-only release. The new media clearance applies only to these exact 12 recordings and does not add a runnable simulator bundle or certify other research runtime dependencies.
+Earlier asset/media status documents describe the initial source-only release. The media clearance applies only to the exact 15 Phase 1–4 recordings (the original 12 and the 3 additional Switch recordings; see the clearance-scope table below); it does not cover the 10 Phase 5 replays, add a runnable simulator bundle or certify other research runtime dependencies.
 
 The media collection preserves the original 12 seed-5,000,000 recordings, including their three failed Switch examples, and adds three explicitly preselected historical-success Switch replays at seed 5,000,001. Phase 1 matches the recorded historical trajectory digest; Phases 3 and 4 match the historical outcomes and step counts but not the trajectory digests. These additions do not change scientific results or benchmark success rates.
 
