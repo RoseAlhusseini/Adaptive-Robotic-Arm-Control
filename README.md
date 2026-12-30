@@ -47,6 +47,37 @@ The [matched comparison supplement](comparisons/README.md) gives direct Phase 1-
 
 See the [production evidence and seven figures](Phase%205%20-%20Dynamics%20monitoring%20and%20diagnosis/README.md), [Pure RL report](studies/pure_rl_five_methods/results/FINAL_REPORT_EN.md), [Fixed Residual report](studies/residual_fixed_comparison/results/RESIDUAL_COMPARISON_REPORT_EN.md), and [verification limits](docs/VERIFICATION.md). Returns are task-specific. Diagnosis accuracy/F1 do not measure robotic task success. Severe faults, ideal simulated sensors, cell clustering and method-host confounding limit generalization. Registered p-values/intervals retain their original scope; no new inferential verdict is added.
 
+## Figures by phase
+
+All figures below were already published and authorized in this repository; no new analysis is added here. Each figure keeps the scope stated in its own README.
+
+**Phases 1-4 (matched certified evaluation).** Each panel shows task success (%), mean final error (mm) and mean failure-penalized decisions for P2 (bounded residual RL), P3 (counterfactual arbitration) and P4 (event-triggered arbitration) with all five algorithms; the dashed line is the Phase 1 IK/PID reference (100 episodes; 300 per RL bar). Bounded residual learning gave the largest gain (Switch) and the fewest decisions (SAC/TD3 Push and Switch); arbitration in P3/P4 did not keep that gain on Switch and used more decisions. See the [matched comparison supplement](comparisons/README.md).
+
+![Push matched comparison](comparisons/figures/MATCHED_push.png)
+![Pick and Place matched comparison](comparisons/figures/MATCHED_pick_and_place.png)
+![Switch matched comparison](comparisons/figures/MATCHED_switch.png)
+
+**Phase 5 (original production, separate cohort).** V4 versus V5 task success, success by injected fault type, diagnosis measures and confusion matrices. Net gains concentrate in Pick and Place friction; P5-main (disturbance 0.008) and exploratory P5-push (0.0) are not pooled; method is confounded with host. Diagnosis accuracy/F1 is not task success.
+
+![Original Phase 5 task success](<Phase%205%20-%20Dynamics%20monitoring%20and%20diagnosis/images/original/P5_original_task_success.png>)
+![Original fault-specific V4 versus V5](comparisons/figures/P5_ORIGINAL_FAULT_ROBUSTNESS.png)
+![Original diagnosis measures](<Phase%205%20-%20Dynamics%20monitoring%20and%20diagnosis/images/original/P5_original_diagnosis.png>)
+![P5-main confusion matrix](<Phase%205%20-%20Dynamics%20monitoring%20and%20diagnosis/images/original/P5_P5-main_confusion.png>)
+![P5-push confusion matrix](<Phase%205%20-%20Dynamics%20monitoring%20and%20diagnosis/images/original/P5_P5-push_confusion.png>)
+
+**FU-1 follow-up (descriptive only, never pooled).**
+
+![FU-1 success under shift](<Phase%205%20-%20Dynamics%20monitoring%20and%20diagnosis/images/fu1/FU1_F3_success_under_shift.png>)
+![FU-1 fault-specific view](comparisons/figures/FU1_FAULT_ROBUSTNESS.png)
+
+**Independent studies: Pure RL versus Fixed Residual RL, five algorithms on three tasks.** Final metrics and learning curves of each study (three training seeds, 300,000 interactions per run). Pure RL learned no Pick and Place policy (0/300 for every method), whereas every Fixed Residual method reached 280-287/300.
+
+| Task | Pure RL | Fixed Residual RL |
+|---|---|---|
+| Push | ![Pure RL Push](studies/pure_rl_five_methods/images/push_final_metrics.png) ![Pure RL Push curves](studies/pure_rl_five_methods/images/push_learning_curves.png) | ![Fixed Residual Push](studies/residual_fixed_comparison/images/push_final_metrics.png) ![Fixed Residual Push curves](studies/residual_fixed_comparison/images/push_learning_curves.png) |
+| Pick and Place | ![Pure RL Pick](studies/pure_rl_five_methods/images/pick_and_place_final_metrics.png) ![Pure RL Pick curves](studies/pure_rl_five_methods/images/pick_and_place_learning_curves.png) | ![Fixed Residual Pick](studies/residual_fixed_comparison/images/pick_and_place_final_metrics.png) ![Fixed Residual Pick curves](studies/residual_fixed_comparison/images/pick_and_place_learning_curves.png) |
+| Switch | ![Pure RL Switch](studies/pure_rl_five_methods/images/switch_final_metrics.png) ![Pure RL Switch curves](studies/pure_rl_five_methods/images/switch_learning_curves.png) | ![Fixed Residual Switch](studies/residual_fixed_comparison/images/switch_final_metrics.png) ![Fixed Residual Switch curves](studies/residual_fixed_comparison/images/switch_learning_curves.png) |
+
 ## Installation and safe inspection
 
 Use Python 3.12 for inspection. These standard-library checks execute no controller or simulation and install nothing:
