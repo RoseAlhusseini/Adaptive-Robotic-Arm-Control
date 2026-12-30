@@ -1,0 +1,16 @@
+task,method,p4_mean_episode_rearbitrations_per_100_steps,p4_mean_rearbitrations_per_episode,p4_mean_steps,p3_selections_per_100_steps,p3_mean_steps
+push,PPO,9.5,27.35,287.1,100.0,284.52
+push,SAC,10.39,26.83,260.63,100.0,223.22
+push,A2C,9.5,27.53,288.93,100.0,286.33
+push,TD3,10.58,27.17,261.0,100.0,208.92
+push,DDPG,10.58,26.81,258.29,100.0,189.76
+pick_and_place,PPO,10.86,49.85,460.86,100.0,457.23
+pick_and_place,SAC,10.91,50.24,462.59,100.0,461.45
+pick_and_place,A2C,10.89,50.39,464.73,100.0,462.17
+pick_and_place,TD3,10.79,51.08,475.85,100.0,472.59
+pick_and_place,DDPG,10.82,50.01,464.05,100.0,459.53
+switch,PPO,10.66,21.93,256.57,100.0,241.55
+switch,SAC,10.94,21.39,249.88,100.0,194.97
+switch,A2C,10.69,21.92,254.57,100.0,248.17
+switch,TD3,10.81,20.97,245.92,100.0,219.36
+switch,DDPG,10.68,22.01,251.98,100.0,237.63

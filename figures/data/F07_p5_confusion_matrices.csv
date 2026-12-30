@@ -1,0 +1,61 @@
+family,actual,predicted,count
+P5-main (Pick and Place + Switch),normal,none,290
+P5-main (Pick and Place + Switch),normal,mass,0
+P5-main (Pick and Place + Switch),normal,friction,0
+P5-main (Pick and Place + Switch),normal,actuator,0
+P5-main (Pick and Place + Switch),normal,combined,0
+P5-main (Pick and Place + Switch),normal,other,0
+P5-main (Pick and Place + Switch),mass,none,27
+P5-main (Pick and Place + Switch),mass,mass,263
+P5-main (Pick and Place + Switch),mass,friction,0
+P5-main (Pick and Place + Switch),mass,actuator,0
+P5-main (Pick and Place + Switch),mass,combined,0
+P5-main (Pick and Place + Switch),mass,other,0
+P5-main (Pick and Place + Switch),friction,none,2
+P5-main (Pick and Place + Switch),friction,mass,2
+P5-main (Pick and Place + Switch),friction,friction,286
+P5-main (Pick and Place + Switch),friction,actuator,0
+P5-main (Pick and Place + Switch),friction,combined,0
+P5-main (Pick and Place + Switch),friction,other,0
+P5-main (Pick and Place + Switch),actuator,none,0
+P5-main (Pick and Place + Switch),actuator,mass,0
+P5-main (Pick and Place + Switch),actuator,friction,0
+P5-main (Pick and Place + Switch),actuator,actuator,290
+P5-main (Pick and Place + Switch),actuator,combined,0
+P5-main (Pick and Place + Switch),actuator,other,0
+P5-main (Pick and Place + Switch),combined,none,0
+P5-main (Pick and Place + Switch),combined,mass,0
+P5-main (Pick and Place + Switch),combined,friction,0
+P5-main (Pick and Place + Switch),combined,actuator,3
+P5-main (Pick and Place + Switch),combined,combined,287
+P5-main (Pick and Place + Switch),combined,other,0
+P5-push (exploratory),normal,none,109
+P5-push (exploratory),normal,mass,0
+P5-push (exploratory),normal,friction,1
+P5-push (exploratory),normal,actuator,0
+P5-push (exploratory),normal,combined,0
+P5-push (exploratory),normal,other,0
+P5-push (exploratory),mass,none,0
+P5-push (exploratory),mass,mass,110
+P5-push (exploratory),mass,friction,0
+P5-push (exploratory),mass,actuator,0
+P5-push (exploratory),mass,combined,0
+P5-push (exploratory),mass,other,0
+P5-push (exploratory),friction,none,16
+P5-push (exploratory),friction,mass,0
+P5-push (exploratory),friction,friction,94
+P5-push (exploratory),friction,actuator,0
+P5-push (exploratory),friction,combined,0
+P5-push (exploratory),friction,other,0
+P5-push (exploratory),actuator,none,0
+P5-push (exploratory),actuator,mass,0
+P5-push (exploratory),actuator,friction,0
+P5-push (exploratory),actuator,actuator,110
+P5-push (exploratory),actuator,combined,0
+P5-push (exploratory),actuator,other,0
+P5-push (exploratory),combined,none,0
+P5-push (exploratory),combined,mass,0
+P5-push (exploratory),combined,friction,0
+P5-push (exploratory),combined,actuator,0
+P5-push (exploratory),combined,combined,110
+P5-push (exploratory),combined,other,0

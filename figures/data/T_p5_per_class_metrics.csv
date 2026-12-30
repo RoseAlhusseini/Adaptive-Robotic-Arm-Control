@@ -1,0 +1,13 @@
+family,class,support,precision (or accuracy),recall (or error rate),F1 (or macro/weighted F1)
+P5-main (Pick and Place + Switch),normal,290,0.9091,1.0,0.9524
+P5-main (Pick and Place + Switch),mass,290,0.9925,0.9069,0.9477
+P5-main (Pick and Place + Switch),friction,290,1.0,0.9862,0.9931
+P5-main (Pick and Place + Switch),actuator,290,0.9898,1.0,0.9949
+P5-main (Pick and Place + Switch),combined,290,1.0,0.9897,0.9948
+P5-main (Pick and Place + Switch),ALL: accuracy / error rate / macro-F1 / weighted-F1,1450,0.9766,0.0234,0.9766 / 0.9766
+P5-push (exploratory),normal,110,0.872,0.9909,0.9277
+P5-push (exploratory),mass,110,1.0,1.0,1.0
+P5-push (exploratory),friction,110,0.9895,0.8545,0.9171
+P5-push (exploratory),actuator,110,1.0,1.0,1.0
+P5-push (exploratory),combined,110,1.0,1.0,1.0
+P5-push (exploratory),ALL: accuracy / error rate / macro-F1 / weighted-F1,550,0.9691,0.0309,0.9690 / 0.9690

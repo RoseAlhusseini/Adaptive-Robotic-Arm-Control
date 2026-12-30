@@ -1,0 +1,91 @@
+task,method,condition,success_pct,successes/episodes
+push,PPO,Phases 1-4 nominal (P1),100.0,
+push,PPO,Phases 1-4 nominal (P2),98.3,
+push,PPO,Phases 1-4 nominal (P3),100.0,
+push,PPO,Phases 1-4 nominal (P4),100.0,
+push,SAC,Phases 1-4 nominal (P1),100.0,
+push,SAC,Phases 1-4 nominal (P2),100.0,
+push,SAC,Phases 1-4 nominal (P3),100.0,
+push,SAC,Phases 1-4 nominal (P4),100.0,
+push,A2C,Phases 1-4 nominal (P1),100.0,
+push,A2C,Phases 1-4 nominal (P2),97.7,
+push,A2C,Phases 1-4 nominal (P3),100.0,
+push,A2C,Phases 1-4 nominal (P4),100.0,
+push,TD3,Phases 1-4 nominal (P1),100.0,
+push,TD3,Phases 1-4 nominal (P2),100.0,
+push,TD3,Phases 1-4 nominal (P3),99.0,
+push,TD3,Phases 1-4 nominal (P4),99.3,
+push,DDPG,Phases 1-4 nominal (P1),100.0,
+push,DDPG,Phases 1-4 nominal (P2),92.7,
+push,DDPG,Phases 1-4 nominal (P3),100.0,
+push,DDPG,Phases 1-4 nominal (P4),100.0,
+push,PPO,"Phase 5 under injected change, V4",100.0,120/120
+push,PPO,"Phase 5 under injected change, V5",99.17,119/120
+push,SAC,"Phase 5 under injected change, V4",100.0,120/120
+push,SAC,"Phase 5 under injected change, V5",100.0,120/120
+push,A2C,"Phase 5 under injected change, V4",100.0,40/40
+push,A2C,"Phase 5 under injected change, V5",100.0,40/40
+push,TD3,"Phase 5 under injected change, V4",100.0,80/80
+push,TD3,"Phase 5 under injected change, V5",100.0,80/80
+push,DDPG,"Phase 5 under injected change, V4",98.75,79/80
+push,DDPG,"Phase 5 under injected change, V5",100.0,80/80
+pick_and_place,PPO,Phases 1-4 nominal (P1),91.0,
+pick_and_place,PPO,Phases 1-4 nominal (P2),96.3,
+pick_and_place,PPO,Phases 1-4 nominal (P3),97.0,
+pick_and_place,PPO,Phases 1-4 nominal (P4),96.7,
+pick_and_place,SAC,Phases 1-4 nominal (P1),91.0,
+pick_and_place,SAC,Phases 1-4 nominal (P2),96.7,
+pick_and_place,SAC,Phases 1-4 nominal (P3),95.0,
+pick_and_place,SAC,Phases 1-4 nominal (P4),93.3,
+pick_and_place,A2C,Phases 1-4 nominal (P1),91.0,
+pick_and_place,A2C,Phases 1-4 nominal (P2),91.0,
+pick_and_place,A2C,Phases 1-4 nominal (P3),95.0,
+pick_and_place,A2C,Phases 1-4 nominal (P4),95.3,
+pick_and_place,TD3,Phases 1-4 nominal (P1),91.0,
+pick_and_place,TD3,Phases 1-4 nominal (P2),96.7,
+pick_and_place,TD3,Phases 1-4 nominal (P3),94.3,
+pick_and_place,TD3,Phases 1-4 nominal (P4),93.7,
+pick_and_place,DDPG,Phases 1-4 nominal (P1),91.0,
+pick_and_place,DDPG,Phases 1-4 nominal (P2),96.7,
+pick_and_place,DDPG,Phases 1-4 nominal (P3),95.7,
+pick_and_place,DDPG,Phases 1-4 nominal (P4),94.3,
+pick_and_place,PPO,"Phase 5 under injected change, V4",80.83,97/120
+pick_and_place,PPO,"Phase 5 under injected change, V5",91.67,110/120
+pick_and_place,SAC,"Phase 5 under injected change, V4",82.5,66/80
+pick_and_place,SAC,"Phase 5 under injected change, V5",93.75,75/80
+pick_and_place,A2C,"Phase 5 under injected change, V4",80.83,97/120
+pick_and_place,A2C,"Phase 5 under injected change, V5",89.17,107/120
+pick_and_place,TD3,"Phase 5 under injected change, V4",85.0,102/120
+pick_and_place,TD3,"Phase 5 under injected change, V5",92.5,111/120
+pick_and_place,DDPG,"Phase 5 under injected change, V4",80.0,96/120
+pick_and_place,DDPG,"Phase 5 under injected change, V5",86.67,104/120
+switch,PPO,Phases 1-4 nominal (P1),69.0,
+switch,PPO,Phases 1-4 nominal (P2),82.7,
+switch,PPO,Phases 1-4 nominal (P3),71.3,
+switch,PPO,Phases 1-4 nominal (P4),68.7,
+switch,SAC,Phases 1-4 nominal (P1),69.0,
+switch,SAC,Phases 1-4 nominal (P2),99.0,
+switch,SAC,Phases 1-4 nominal (P3),79.0,
+switch,SAC,Phases 1-4 nominal (P4),69.3,
+switch,A2C,Phases 1-4 nominal (P1),69.0,
+switch,A2C,Phases 1-4 nominal (P2),82.0,
+switch,A2C,Phases 1-4 nominal (P3),69.7,
+switch,A2C,Phases 1-4 nominal (P4),69.0,
+switch,TD3,Phases 1-4 nominal (P1),69.0,
+switch,TD3,Phases 1-4 nominal (P2),98.3,
+switch,TD3,Phases 1-4 nominal (P3),75.0,
+switch,TD3,Phases 1-4 nominal (P4),70.3,
+switch,DDPG,Phases 1-4 nominal (P1),69.0,
+switch,DDPG,Phases 1-4 nominal (P2),73.7,
+switch,DDPG,Phases 1-4 nominal (P3),72.0,
+switch,DDPG,Phases 1-4 nominal (P4),70.0,
+switch,PPO,"Phase 5 under injected change, V4",100.0,120/120
+switch,PPO,"Phase 5 under injected change, V5",100.0,120/120
+switch,SAC,"Phase 5 under injected change, V4",100.0,120/120
+switch,SAC,"Phase 5 under injected change, V5",100.0,120/120
+switch,A2C,"Phase 5 under injected change, V4",100.0,120/120
+switch,A2C,"Phase 5 under injected change, V5",100.0,120/120
+switch,TD3,"Phase 5 under injected change, V4",100.0,120/120
+switch,TD3,"Phase 5 under injected change, V5",100.0,120/120
+switch,DDPG,"Phase 5 under injected change, V4",100.0,120/120
+switch,DDPG,"Phase 5 under injected change, V5",100.0,120/120

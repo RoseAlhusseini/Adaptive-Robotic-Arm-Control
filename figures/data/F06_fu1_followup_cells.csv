@@ -1,0 +1,6 @@
+cell,v5_shift,v4_shift,b,c,detected_of_40,diag_accuracy
+A2C|push|22,39/40,40/40,0,1,40,1.0
+A2C|push|33,35/40,40/40,0,5,39,0.98
+DDPG|push|22,40/40,40/40,0,0,38,0.96
+SAC|pick_and_place|11,36/40,34/40,3,1,38,0.96
+TD3|push|33,40/40,40/40,0,0,38,0.96

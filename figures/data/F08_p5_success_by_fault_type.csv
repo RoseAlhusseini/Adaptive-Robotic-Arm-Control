@@ -1,0 +1,11 @@
+task,shift_type,v4_success,v4_n,v5_success,v5_n
+pick_and_place,normal,140,140,140,140
+pick_and_place,mass,140,140,140,140
+pick_and_place,friction,38,140,87,140
+pick_and_place,actuator,140,140,140,140
+pick_and_place,combined,140,140,140,140
+switch,normal,150,150,150,150
+switch,mass,150,150,150,150
+switch,friction,150,150,150,150
+switch,actuator,150,150,150,150
+switch,combined,150,150,150,150

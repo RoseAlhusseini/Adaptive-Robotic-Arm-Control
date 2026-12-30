@@ -1,0 +1,16 @@
+task,method,P2_mm,P3_mm,P4_mm
+push,PPO,21.8,22.5,22.4
+push,SAC,20.6,22.4,22.7
+push,A2C,22.4,21.8,21.6
+push,TD3,20.3,22.3,23.0
+push,DDPG,22.3,21.8,22.8
+pick_and_place,PPO,18.9,15.6,16.0
+pick_and_place,SAC,28.0,16.8,17.4
+pick_and_place,A2C,19.1,16.6,16.4
+pick_and_place,TD3,21.4,15.7,18.6
+pick_and_place,DDPG,30.1,20.4,19.4
+switch,PPO,40.0,41.8,41.9
+switch,SAC,43.0,42.8,42.4
+switch,A2C,40.2,41.9,41.8
+switch,TD3,43.5,42.6,42.4
+switch,DDPG,45.2,42.3,42.7

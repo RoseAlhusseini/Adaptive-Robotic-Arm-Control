@@ -1,0 +1,31 @@
+family,class,support,metric,value
+P5-main (Pick and Place + Switch),normal,290,Precision,0.9091
+P5-main (Pick and Place + Switch),normal,290,Recall,1.0
+P5-main (Pick and Place + Switch),normal,290,F1-score,0.9524
+P5-main (Pick and Place + Switch),mass,290,Precision,0.9925
+P5-main (Pick and Place + Switch),mass,290,Recall,0.9069
+P5-main (Pick and Place + Switch),mass,290,F1-score,0.9477
+P5-main (Pick and Place + Switch),friction,290,Precision,1.0
+P5-main (Pick and Place + Switch),friction,290,Recall,0.9862
+P5-main (Pick and Place + Switch),friction,290,F1-score,0.9931
+P5-main (Pick and Place + Switch),actuator,290,Precision,0.9898
+P5-main (Pick and Place + Switch),actuator,290,Recall,1.0
+P5-main (Pick and Place + Switch),actuator,290,F1-score,0.9949
+P5-main (Pick and Place + Switch),combined,290,Precision,1.0
+P5-main (Pick and Place + Switch),combined,290,Recall,0.9897
+P5-main (Pick and Place + Switch),combined,290,F1-score,0.9948
+P5-push (exploratory),normal,110,Precision,0.872
+P5-push (exploratory),normal,110,Recall,0.9909
+P5-push (exploratory),normal,110,F1-score,0.9277
+P5-push (exploratory),mass,110,Precision,1.0
+P5-push (exploratory),mass,110,Recall,1.0
+P5-push (exploratory),mass,110,F1-score,1.0
+P5-push (exploratory),friction,110,Precision,0.9895
+P5-push (exploratory),friction,110,Recall,0.8545
+P5-push (exploratory),friction,110,F1-score,0.9171
+P5-push (exploratory),actuator,110,Precision,1.0
+P5-push (exploratory),actuator,110,Recall,1.0
+P5-push (exploratory),actuator,110,F1-score,1.0
+P5-push (exploratory),combined,110,Precision,1.0
+P5-push (exploratory),combined,110,Recall,1.0
+P5-push (exploratory),combined,110,F1-score,1.0

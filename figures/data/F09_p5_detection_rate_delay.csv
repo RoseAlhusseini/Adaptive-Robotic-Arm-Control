@@ -1,0 +1,11 @@
+family,method,detected,injected,detection_rate_pct,mean_delay_steps
+P5-main,PPO,231,240,96.25,40.7
+P5-main,SAC,197,200,98.5,50.8
+P5-main,A2C,235,240,97.92,43.9
+P5-main,TD3,234,240,97.5,43.44
+P5-main,DDPG,235,240,97.92,43.09
+P5-push,PPO,117,120,97.5,53.93
+P5-push,SAC,112,120,93.33,39.21
+P5-push,A2C,40,40,100.0,58.33
+P5-push,TD3,77,80,96.25,42.1
+P5-push,DDPG,78,80,97.5,46.41

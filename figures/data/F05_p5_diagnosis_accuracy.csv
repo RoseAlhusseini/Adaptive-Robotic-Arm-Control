@@ -1,0 +1,16 @@
+method,task,accuracy,macro_f1
+PPO,pick_and_place,1.0,1.0
+PPO,switch,0.94,0.9386
+PPO,push,0.98,0.9799
+SAC,pick_and_place,0.99,0.99
+SAC,switch,0.98,0.98
+SAC,push,0.94,0.9392
+A2C,pick_and_place,1.0,1.0
+A2C,switch,0.9667,0.9664
+A2C,push,1.0,1.0
+TD3,pick_and_place,0.9933,0.9933
+TD3,switch,0.9333,0.9329
+TD3,push,0.97,0.9698
+DDPG,pick_and_place,1.0,1.0
+DDPG,switch,0.9667,0.9664
+DDPG,push,0.98,0.9799

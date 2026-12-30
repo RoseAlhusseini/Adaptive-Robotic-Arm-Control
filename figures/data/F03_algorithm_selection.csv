@@ -1,0 +1,26 @@
+evidence_source,method,equal_task_success_pct
+Fixed Residual study (PRIMARY),PPO,88.78
+Fixed Residual study (PRIMARY),SAC,96.11
+Fixed Residual study (PRIMARY),A2C,88.78
+Fixed Residual study (PRIMARY),TD3,95.0
+Fixed Residual study (PRIMARY),DDPG,94.44
+"Certified rebuild, P2 residual",PPO,92.43
+"Certified rebuild, P2 residual",SAC,98.57
+"Certified rebuild, P2 residual",A2C,90.23
+"Certified rebuild, P2 residual",TD3,98.33
+"Certified rebuild, P2 residual",DDPG,87.7
+"Phase 5, residual partner under shift",PPO,91.67
+"Phase 5, residual partner under shift",SAC,94.58
+"Phase 5, residual partner under shift",A2C,94.17
+"Phase 5, residual partner under shift",TD3,93.06
+"Phase 5, residual partner under shift",DDPG,93.06
+"Phase 5, V5 hybrid under shift",PPO,96.95
+"Phase 5, V5 hybrid under shift",SAC,97.92
+"Phase 5, V5 hybrid under shift",A2C,96.39
+"Phase 5, V5 hybrid under shift",TD3,97.5
+"Phase 5, V5 hybrid under shift",DDPG,95.56
+Pure RL study,PPO,66.67
+Pure RL study,SAC,51.56
+Pure RL study,A2C,27.89
+Pure RL study,TD3,46.89
+Pure RL study,DDPG,19.89
