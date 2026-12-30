@@ -10,7 +10,7 @@ This Capstone develops and evaluates a hybrid controller for a simulated six-joi
 
 ## Contents
 
-[Five phases](#five-phases) · [Architecture](#architecture) · [Tasks](#tasks) · [Algorithms](#five-reinforcement-learning-algorithms) · [Repository layout](#repository-layout) · [Results and performance plots](#results-and-performance-plots) · [Verified findings](#verified-findings) · [Video demonstrations](#video-demonstrations) · [Installation and reproduction](#installation-inspection-and-reproduction) · [Publication scope](#publication-scope-and-limitations)
+[Five phases](#five-phases) · [Architecture](#architecture) · [Tasks](#tasks) · [Algorithms](#five-reinforcement-learning-algorithms) · [Repository layout](#repository-layout) · [Results and performance plots](#results-and-performance-plots) · [Verified findings](#verified-findings) · [Video demonstrations](#video-demonstrations) · [Installation and reproduction](#installation-inspection-and-reproduction) · [Publication scope](#publication-scope-and-limitations) · [Acknowledgements](#acknowledgements-and-third-party-licences)
 
 ## Five phases
 
@@ -129,13 +129,17 @@ See the [production evidence and seven figures](Phase%205%20-%20Dynamics%20monit
 
 ## Video demonstrations
 
+The repository contains **25 MuJoCo videos**: 15 Phase 1–4 replay recordings and 10 Phase 5 local replays. All are illustrative single episodes, not original benchmark or production footage, and each carries its provenance, checksum and label.
+
+### Phase 1–4 replay recordings
+
 [View the 15 verified MuJoCo replay videos](media/README.md), including the three failed Switch demonstrations. These are newly recorded fixed-seed demonstrations, not original benchmark footage or updated benchmark success-rate evidence. [Provenance and checksums](media/PROVENANCE.csv), [Switch diagnosis](media/diagnostics/README.md), and [third-party notices](media/THIRD_PARTY_NOTICES.md) accompany the clips.
 
-Earlier asset/media status documents describe the initial source-only release. The media clearance applies only to the exact 15 Phase 1–4 recordings (the original 12 and the 3 additional Switch recordings; see the clearance-scope table below); it does not cover the 10 Phase 5 replays, add a runnable simulator bundle or certify other research runtime dependencies.
+Earlier asset/media status documents describe the initial source-only release. The media clearance applies only to the exact 15 Phase 1–4 recordings (the original 12 and the 3 additional Switch recordings; see the clearance-scope table below); the 10 Phase 5 replays have their own separate clearance (table below). Neither clearance adds a runnable simulator bundle or certify other research runtime dependencies.
 
 The media collection preserves the original 12 seed-5,000,000 recordings, including their three failed Switch examples, and adds three explicitly preselected historical-success Switch replays at seed 5,000,001. Phase 1 matches the recorded historical trajectory digest; Phases 3 and 4 match the historical outcomes and step counts but not the trajectory digests. These additions do not change scientific results or benchmark success rates.
 
-### Phase 5 local replays (pending owner media clearance)
+### Phase 5 local replays
 
 > Local replay using the final implementation. Not original production footage.
 
@@ -149,7 +153,7 @@ The media collection preserves the original 12 seed-5,000,000 recordings, includ
 |---|---:|---|
 | Original Phase 1–4 fixed-seed recordings (evaluation seed 5,000,000; nine successes, three Switch failures) | 12 | Cleared for media-only distribution with the bundled third-party notices ([RIGHTS_CLEARANCE.md](media/RIGHTS_CLEARANCE.md)). |
 | Additional preselected Phase 1, 3 and 4 Switch success recordings (evaluation seed 5,000,001) | 3 | Covered by the same clearance, as an explicit addendum for these exact files ([RIGHTS_CLEARANCE.md](media/RIGHTS_CLEARANCE.md)). |
-| New Phase 5 local replays (seven episodes and three side-by-side comparisons) | 10 | Rights review complete with no third-party barrier ([RIGHTS_REVIEW.md](media/phase_5/RIGHTS_REVIEW.md)); publication requires the owner's separate media clearance. The clearance of the 15 recordings above does not extend to them. |
+| New Phase 5 local replays (seven episodes and three side-by-side comparisons) | 10 | Cleared by the owner (2026-12-30) for media-only distribution with the bundled third-party notices, after a completed rights review with no third-party barrier ([RIGHTS_REVIEW.md](media/phase_5/RIGHTS_REVIEW.md), [clearance addendum](media/RIGHTS_CLEARANCE.md#phase-5-local-replays-addendum)). This is a separate clearance for these exact files. |
 
 The clearances cover only the exact files listed in the checksum manifests; they are not a blanket release for other footage. The three October 2026 historical V5 demonstrations are not included in this repository.
 
@@ -185,3 +189,7 @@ Owner-controlled, verified figures are included. The separately documented Phase
 [Publication permissions](docs/PUBLICATION_PERMISSIONS.md) document scope. Third-party licenses applicable to the replay media are documented in [media notices](media/THIRD_PARTY_NOTICES.md). No runtime certification or license grant over other unresolved materials is implied.
 
 The derived performance plots in [`figures/`](figures) and the algorithm recommendation were added with the owner's authorization (2026-12-30); they are recomputed from the published episode records and keep the disclosures stated above.
+
+## Acknowledgements and third-party licences
+
+The simulations use the [MuJoCo](https://github.com/google-deepmind/mujoco) physics engine and the UR5e and Robotiq 2F-85 models of [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie) (UR5e: BSD-3-Clause; Robotiq 2F-85: BSD-2-Clause); learning uses [Stable-Baselines3](https://github.com/DLR-RM/stable-baselines3) and PyTorch. The robot models are not redistributed here; the rendered videos keep the bundled notices: [third-party notices](media/THIRD_PARTY_NOTICES.md), [UR5e licence](media/licenses/universal_robots_ur5e_LICENSE.txt), [Robotiq licence](media/licenses/robotiq_2f85_LICENSE.txt) and [caption font (DejaVu) licence](media/licenses/LICENSE_DEJAVU.txt). No third-party name is used as an endorsement.

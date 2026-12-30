@@ -1,6 +1,6 @@
 # Rights review: Phase 5 local replay media
 
-Status: **Rights review complete — no third-party barrier found. Publication still requires the owner's explicit media clearance; no upload is authorized by this review.**
+Status: **Rights review complete — no third-party barrier found. The owner explicitly approved public distribution of these ten MP4 files and three stills on 2026-12-30, subject to this review and the bundled third-party notices.**
 
 Scope: the ten MP4 files and three stills in this folder (identities in [VIDEO_SHA256SUMS](VIDEO_SHA256SUMS) and [PROVENANCE_P5.csv](PROVENANCE_P5.csv)).
 

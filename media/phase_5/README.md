@@ -1,4 +1,4 @@
-# Phase 5 MuJoCo replay demonstrations (pending owner media clearance)
+# Phase 5 MuJoCo replay demonstrations
 
 > Local replay using the final implementation. Not original production footage.
 
@@ -22,4 +22,4 @@ Synchronized V4-versus-V5 comparisons (same registered seed, fault and schedule;
 
 **Overlays and playback.** Labels show only recorded values: the injected change and its applied step, and for V5 the detection step, episode diagnosis and the logged adaptation mode and expert (Pick and Place logs every 5 steps). V4 has no per-step log, so no V4 indicators are drawn. Playback is real time for every clip (50 frames per second = one 0.02 s control step per frame); the final frame is held for 2 s, as stated on screen.
 
-**Status.** Illustrative single episodes, not performance evidence. [Rights review](RIGHTS_REVIEW.md) complete; publication requires the owner's media clearance.
+**Status.** Illustrative single episodes, not performance evidence. Cleared by the owner (2026-12-30) for media-only distribution with the bundled third-party notices, after the completed [rights review](RIGHTS_REVIEW.md).

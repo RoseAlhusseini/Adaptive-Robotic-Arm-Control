@@ -11,3 +11,7 @@ This finding covers this exact MP4 manifest and these observed inputs. It is not
 Licenses: [UR5e](licenses/universal_robots_ur5e_LICENSE.txt), [Robotiq](licenses/robotiq_2f85_LICENSE.txt), [caption font](licenses/LICENSE_DEJAVU.txt).
 
 The three additional seed-5,000,001 Switch replays use the same unchanged audited Switch scene, 28 mesh inputs and caption font as the original set. No new external rendering asset or audio source was introduced. Their exact SHA-256 identities are in VIDEO_SHA256SUMS and ADDITIONAL_SWITCH_PROVENANCE.csv. Existing third-party notices and full license texts are retained unchanged.
+
+## Phase 5 local replays addendum
+
+On 2026-12-30 the owner explicitly approved public distribution of the ten Phase 5 local replay MP4 files and three stills in [phase_5/](phase_5/README.md) (seven individual replays and three synchronized V4-versus-V5 comparisons), subject to the completed [rights review](phase_5/RIGHTS_REVIEW.md) and the bundled third-party notices. They use the same 28 audited mesh files, the same three scene XMLs and the same DejaVu Sans caption font as the recordings above. Exact identities: [phase_5/VIDEO_SHA256SUMS](phase_5/VIDEO_SHA256SUMS). Every clip keeps the label "Local replay using the final implementation. Not original production footage." This addendum covers only these exact files; the October 2026 historical V5 demonstrations and any other footage remain excluded.
