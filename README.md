@@ -135,6 +135,14 @@ Earlier asset/media status documents describe the initial source-only release. T
 
 The media collection preserves the original 12 seed-5,000,000 recordings, including their three failed Switch examples, and adds three explicitly preselected historical-success Switch replays at seed 5,000,001. Phase 1 matches the recorded historical trajectory digest; Phases 3 and 4 match the historical outcomes and step counts but not the trajectory digests. These additions do not change scientific results or benchmark success rates.
 
+### Phase 5 local replays (pending owner media clearance)
+
+> Local replay using the final implementation. Not original production footage.
+
+[Ten Phase 5 replay videos](media/phase_5/README.md): V4 and V5 on the same registered combined-fault episode of Push, Pick and Place and Switch (individually and side by side, synchronized by control step), plus a V5 Pick and Place friction demonstration. On-screen labels show the controller, algorithm, task, fault, injection step and, for V5, detection step, diagnosis and logged adaptation mode. Success, steps, injection, detection and diagnosis match the production records; trajectories are not bit-identical.
+
+![Switch V4 vs V5 replay](media/phase_5/stills/P5_replay_compare_switch_V4_R5_vs_V5_R6_combined_severe_SAC22_after_injection_plus10_step30.png)
+
 ## Installation, inspection and reproduction
 
 Use Python 3.12 for inspection. These standard-library checks execute no controller or simulation and install nothing:

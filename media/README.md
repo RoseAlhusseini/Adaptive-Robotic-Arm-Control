@@ -41,3 +41,9 @@ The collection now contains 15 videos: the original 12 recordings above plus the
 These episodes were selected from original native-success records before replay, using the earliest such primary-evaluation seed for each phase. This disclosed post-hoc selection supplies success examples; it does not change scientific results, benchmark success rates or the interpretation of the original failures. A matching digest concerns the recorded actions/observations, not every internal simulator state. All three clips are new footage even where a digest matches.
 
 [Additional provenance and historical comparison](ADDITIONAL_SWITCH_PROVENANCE.csv) · [All 15 video checksums](VIDEO_SHA256SUMS). The original PROVENANCE.csv and its two unavailable Phase 2 trajectory digests remain unchanged.
+
+## Phase 5 local replays (pending owner media clearance)
+
+> Local replay using the final implementation. Not original production footage.
+
+Ten further videos from seven pre-registered Phase 5 production episodes (SAC, training seed 22): V4 and V5 on the first combined-fault episode of each task, three synchronized V4-versus-V5 comparisons and one V5 Pick and Place friction demonstration. All discrete outcomes match the production records; trajectories are not bit-identical. See [phase_5/README.md](phase_5/README.md), [provenance](phase_5/PROVENANCE_P5.csv), [checksums](phase_5/VIDEO_SHA256SUMS) and the [rights review](phase_5/RIGHTS_REVIEW.md). The clearance of the fifteen recordings above does not extend to these files.
