@@ -143,6 +143,16 @@ The media collection preserves the original 12 seed-5,000,000 recordings, includ
 
 ![Switch V4 vs V5 replay](media/phase_5/stills/P5_replay_compare_switch_V4_R5_vs_V5_R6_combined_severe_SAC22_after_injection_plus10_step30.png)
 
+### Publication clearance scope of the videos
+
+| Recordings | Count | Clearance status |
+|---|---:|---|
+| Original Phase 1–4 fixed-seed recordings (evaluation seed 5,000,000; nine successes, three Switch failures) | 12 | Cleared for media-only distribution with the bundled third-party notices ([RIGHTS_CLEARANCE.md](media/RIGHTS_CLEARANCE.md)). |
+| Additional preselected Phase 1, 3 and 4 Switch success recordings (evaluation seed 5,000,001) | 3 | Covered by the same clearance, as an explicit addendum for these exact files ([RIGHTS_CLEARANCE.md](media/RIGHTS_CLEARANCE.md)). |
+| New Phase 5 local replays (seven episodes and three side-by-side comparisons) | 10 | Rights review complete with no third-party barrier ([RIGHTS_REVIEW.md](media/phase_5/RIGHTS_REVIEW.md)); publication requires the owner's separate media clearance. The clearance of the 15 recordings above does not extend to them. |
+
+The clearances cover only the exact files listed in the checksum manifests; they are not a blanket release for other footage. The three October 2026 historical V5 demonstrations are not included in this repository.
+
 ## Installation, inspection and reproduction
 
 Use Python 3.12 for inspection. These standard-library checks execute no controller or simulation and install nothing:
